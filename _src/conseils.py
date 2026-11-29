@@ -2643,4 +2643,64 @@ ARTICLES = [
 <h2>Faire diagnostiquer votre réseau</h2>
 <p>Nous mesurons votre réseau sur place, repérons ce qui le ralentit, puis installons si besoin des bornes Wi-Fi professionnelles, un câblage propre et des réseaux séparés, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un diagnostic</a>.</p>
 """),
+    dict(
+        slug="camera-interieure-exterieure",
+        title="Caméra intérieure ou extérieure : choisir le bon modèle pour chaque endroit",
+        short="Intérieure ou extérieure",
+        seo="Caméra intérieure ou extérieure, dôme ou tube : bien choisir pour un commerce",
+        desc="Étanchéité, résistance aux chocs, chaleur, sel, forme dôme ou tube : les critères pour choisir une caméra adaptée à chaque emplacement d'un commerce ou d'un bureau.",
+        summary="Une caméra d'intérieur posée dehors ne tient pas longtemps, et l'inverse coûte souvent pour rien. Les critères pour choisir le bon modèle à chaque endroit.",
+        date="2026-11-29",
+        related=["resolution-camera", "vision-de-nuit"],
+        body="""
+<p>Toutes les caméras ne se valent pas selon l'endroit où on les pose. Une caméra d'intérieur installée sous un auvent finit par prendre l'humidité, une caméra exposée au soleil du Sud chauffe, une caméra à portée de main se fait arracher. À l'inverse, poser partout des modèles d'extérieur renforcés n'a pas toujours de sens. Voici les critères qui permettent de choisir le bon modèle pour chaque emplacement.</p>
+
+<h2>À l'intérieur : discrétion et angle de vue</h2>
+<p>À l'intérieur, la caméra n'a pas à affronter les intempéries. Les critères qui comptent sont surtout :</p>
+<ul>
+  <li><b>L'angle de vue</b> adapté à la pièce : large pour une vue d'ensemble, plus serré pour la caisse ou l'entrée.</li>
+  <li><b>La discrétion</b>, pour s'intégrer à un magasin ou un bureau sans attirer l'œil.</li>
+  <li><b>La vision de nuit</b>, pour les heures de fermeture.</li>
+  <li><b>La position</b> : en hauteur, mais pas trop, pour voir les visages et rester hors de portée.</li>
+</ul>
+
+<h2>À l'extérieur : résister au temps et aux chocs</h2>
+<p>Dehors, la caméra doit tenir pendant des années face à la pluie, au soleil, au vent et parfois aux mains malveillantes.</p>
+<ul>
+  <li><b>L'étanchéité</b> : le boîtier doit être prévu pour l'extérieur, protégé contre la poussière et les projections d'eau. C'est indiqué par un indice de protection dans les caractéristiques.</li>
+  <li><b>La résistance aux chocs</b> : pour une caméra à portée d'un coup de bâton, un boîtier anti-vandalisme renforcé s'impose.</li>
+  <li><b>La tenue à la chaleur</b> : en plein soleil, l'intérieur du boîtier monte vite en température. Un emplacement à l'ombre ou sous un débord de toit prolonge sa durée de vie.</li>
+  <li><b>Le sel et l'humidité</b> près du littoral, qui attaquent les fixations et voilent l'objectif : prévoir des fixations adaptées et un nettoyage régulier.</li>
+  <li><b>Un câble protégé</b> en gaine, pour qu'on ne puisse pas le couper facilement.</li>
+</ul>
+
+<h2>Dôme ou tube ?</h2>
+<h3>La caméra dôme</h3>
+<ul>
+  <li><b>Discrète</b> : on ne sait pas exactement où elle regarde.</li>
+  <li><b>Plus difficile à arracher ou à orienter</b> autrement, surtout en version anti-vandalisme.</li>
+  <li><b>Idéale au plafond</b>, à l'intérieur comme sous un porche ou un auvent.</li>
+</ul>
+<h3>La caméra tube</h3>
+<ul>
+  <li><b>Très visible</b>, et donc dissuasive.</li>
+  <li><b>Souvent dotée d'une vision de nuit à plus longue portée</b>, adaptée aux cours et parkings.</li>
+  <li><b>Idéale en façade</b> ou sur un mur, en hauteur.</li>
+</ul>
+<p>Dans beaucoup d'installations, on combine les deux : des dômes à l'intérieur et sous les auvents, des tubes pour les grands extérieurs.</p>
+
+<h2>Les emplacements intermédiaires</h2>
+<p>Certains endroits ne sont ni vraiment dedans, ni vraiment dehors : porche, entrée de parking couvert, réserve non chauffée, local poubelles, sous-sol humide. Ils demandent un modèle d'extérieur, car l'humidité, la poussière et les écarts de température y sont importants.</p>
+
+<h2>Filmer à travers une vitre : à éviter</h2>
+<p>Installer une caméra d'intérieur derrière la vitrine pour filmer la rue ou la terrasse pose problème : la nuit, l'éclairage infrarouge se reflète dans le verre et l'image devient blanche. Pour surveiller l'extérieur, une caméra posée dehors donne de bien meilleurs résultats. Voir notre article sur la <a href="/conseils/vision-de-nuit">vision de nuit</a>.</p>
+
+<h2>Ce que la caméra doit permettre de voir</h2>
+<p>Avant de choisir le boîtier, il faut savoir ce que l'on attend de chaque caméra : une vue d'ensemble, ou un visage identifiable à l'entrée. C'est ce qui détermine l'objectif et l'emplacement, comme nous l'expliquons dans notre article <a href="/conseils/resolution-camera">résolution, angle, distance</a>.</p>
+<p>À l'extérieur comme à l'intérieur, la caméra doit filmer uniquement vos propres locaux et accès, et non la voie publique ou les propriétés voisines.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr.</p>
+
+<h2>Le bon modèle à chaque endroit</h2>
+<p>Lors de la visite gratuite, nous choisissons pour chaque emplacement le modèle adapté, intérieur ou extérieur, dôme ou tube, en tenant compte du soleil, de l'humidité et des risques de vandalisme, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
+"""),
 ]
