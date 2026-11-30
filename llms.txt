@@ -71,6 +71,7 @@
 - [Commerce saisonnier : sécuriser la haute saison et la fermeture hivernale](https://belaconnect.fr/conseils/commerce-saisonnier): Beaucoup de monde l'été, un local vide l'hiver : comment adapter la sécurité d'un commerce saisonnier à ses deux vies.
 - [Internet lent au bureau ou au magasin : les causes les plus fréquentes](https://belaconnect.fr/conseils/reseau-lent-entreprise): Avant de changer d'abonnement, vérifiez le réseau à l'intérieur de vos locaux : c'est souvent là que se trouve le vrai problème.
 - [Caméra intérieure ou extérieure : choisir le bon modèle pour chaque endroit](https://belaconnect.fr/conseils/camera-interieure-exterieure): Une caméra d'intérieur posée dehors ne tient pas longtemps, et l'inverse coûte souvent pour rien. Les critères pour choisir le bon modèle à chaque endroit.
+- [Mots de passe et messagerie : protéger les comptes de votre entreprise](https://belaconnect.fr/conseils/proteger-comptes-entreprise): Un mot de passe réutilisé ou un faux e-mail suffit à bloquer une petite entreprise. Les règles simples pour protéger ses comptes au quotidien.
 
 ## Informations utiles
 

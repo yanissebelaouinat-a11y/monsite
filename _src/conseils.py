@@ -2703,4 +2703,62 @@ ARTICLES = [
 <h2>Le bon modèle à chaque endroit</h2>
 <p>Lors de la visite gratuite, nous choisissons pour chaque emplacement le modèle adapté, intérieur ou extérieur, dôme ou tube, en tenant compte du soleil, de l'humidité et des risques de vandalisme, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="proteger-comptes-entreprise",
+        title="Mots de passe et messagerie : protéger les comptes de votre entreprise",
+        short="Protéger ses comptes",
+        seo="Protéger les comptes d'une petite entreprise : mots de passe, double authentification, phishing",
+        desc="Messagerie, banque, logiciel de caisse, réseaux sociaux : les règles simples pour éviter qu'un mot de passe volé ou un faux e-mail ne mette votre commerce en difficulté.",
+        summary="Un mot de passe réutilisé ou un faux e-mail suffit à bloquer une petite entreprise. Les règles simples pour protéger ses comptes au quotidien.",
+        date="2026-11-30",
+        related=["sauvegardes-3-2-1", "cameras-a-distance"],
+        body="""
+<p>Une petite entreprise utilise chaque jour une dizaine de comptes en ligne : messagerie, banque, logiciel de caisse ou de facturation, comptes des fournisseurs, application des caméras, réseaux sociaux, fiche Google. Si l'un d'eux tombe entre de mauvaises mains, les conséquences peuvent être lourdes : virement frauduleux, messages envoyés en votre nom, données de clients exposées, accès à vos caméras. La bonne nouvelle, c'est que quelques règles simples évitent la grande majorité de ces problèmes.</p>
+
+<h2>Le point faible n°1 : le mot de passe réutilisé</h2>
+<p>Quand un site se fait pirater, les adresses e-mail et mots de passe de ses utilisateurs circulent. Si vous utilisez le même mot de passe ailleurs, tous vos comptes deviennent accessibles.</p>
+<ul>
+  <li><b>Un mot de passe différent pour chaque compte</b>, en particulier pour la messagerie et la banque.</li>
+  <li><b>Des mots de passe longs</b> : une phrase de plusieurs mots est plus solide et plus facile à retenir qu'un mot court compliqué.</li>
+  <li><b>Un gestionnaire de mots de passe</b> pour les retenir à votre place, plutôt qu'un carnet ou un fichier sur le bureau.</li>
+  <li><b>Changer les mots de passe par défaut</b> des appareils : box, enregistreur des caméras, alarme, imprimante.</li>
+</ul>
+
+<h2>La double authentification : la protection la plus efficace</h2>
+<p>La double authentification ajoute une étape à la connexion : en plus du mot de passe, un code arrive sur votre téléphone ou une application vous demande de valider. Même si votre mot de passe est volé, personne ne peut se connecter sans ce second élément.</p>
+<p>Activez-la en priorité sur :</p>
+<ul>
+  <li><b>La messagerie</b>, qui permet de réinitialiser tous les autres comptes.</li>
+  <li><b>La banque</b> et les services de paiement.</li>
+  <li><b>Le logiciel de caisse ou de facturation.</b></li>
+  <li><b>L'application des caméras et de l'alarme.</b> Voir notre article <a href="/conseils/cameras-a-distance">voir ses caméras à distance en sécurité</a>.</li>
+</ul>
+
+<h2>Reconnaître un faux e-mail</h2>
+<p>Beaucoup d'attaques commencent par un message qui imite un fournisseur, une banque, un transporteur ou un service officiel. Quelques signes doivent alerter :</p>
+<ul>
+  <li><b>Une urgence inhabituelle</b> : compte bloqué, facture impayée, colis en attente.</li>
+  <li><b>Une demande de changement de coordonnées bancaires</b> d'un fournisseur.</li>
+  <li><b>Un lien ou une pièce jointe</b> inattendus.</li>
+  <li><b>Une adresse d'expéditeur</b> légèrement différente de l'habituelle.</li>
+</ul>
+<p>En cas de doute, ne cliquez pas : rappelez l'interlocuteur à un numéro que vous connaissez déjà, pas celui indiqué dans le message. C'est particulièrement important avant tout virement ou changement de RIB.</p>
+
+<h2>Un compte par personne</h2>
+<ul>
+  <li><b>Évitez les comptes partagés</b> par toute l'équipe avec un seul mot de passe.</li>
+  <li><b>Donnez à chacun ses propres accès</b>, avec seulement les droits nécessaires.</li>
+  <li><b>Retirez les accès le jour même</b> du départ d'un salarié, d'un stagiaire ou d'un prestataire.</li>
+</ul>
+
+<h2>Mettre à jour les appareils</h2>
+<p>Ordinateurs, téléphones, box, enregistreur, caméras : les mises à jour corrigent des failles de sécurité. Un appareil qui n'est plus mis à jour depuis longtemps reste vulnérable à des attaques connues de tous. Activez les mises à jour automatiques quand c'est possible, et remplacez le matériel qui n'en reçoit plus.</p>
+
+<h2>Se préparer au pire</h2>
+<p>Même avec de bonnes habitudes, un incident peut arriver. Des <b>sauvegardes régulières</b>, dont une copie hors de vos locaux, permettent de repartir sans tout perdre. Voir notre article sur la <a href="/conseils/sauvegardes-3-2-1">règle des sauvegardes 3-2-1</a>. Notez aussi quelque part, en lieu sûr, comment récupérer l'accès à vos comptes principaux.</p>
+<p class="small-note">Ces informations sont données à titre indicatif. En cas de piratage ou d'escroquerie, des ressources officielles sont disponibles sur cybermalveillance.gouv.fr et service-public.fr.</p>
+
+<h2>Sécuriser votre informatique avec nous</h2>
+<p>Nous vous aidons à mettre en place des accès individuels, des mots de passe solides sur vos équipements, des mises à jour et des sauvegardes régulières, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
+"""),
 ]
