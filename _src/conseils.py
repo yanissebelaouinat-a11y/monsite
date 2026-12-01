@@ -2761,4 +2761,63 @@ ARTICLES = [
 <h2>Sécuriser votre informatique avec nous</h2>
 <p>Nous vous aidons à mettre en place des accès individuels, des mots de passe solides sur vos équipements, des mises à jour et des sauvegardes régulières, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="demenager-commerce",
+        title="Déménager ou reprendre un commerce : que faire de l'installation de sécurité ?",
+        short="Déménager son commerce",
+        seo="Déménagement ou reprise d'un commerce : caméras, alarme et réseau",
+        desc="Reprise d'un fonds, changement de local, agrandissement : comment récupérer, reprendre ou remettre à neuf caméras, alarme et réseau sans repartir de zéro ni laisser de failles.",
+        summary="Reprendre l'installation d'un autre, emporter la sienne ou tout refaire : les questions à se poser quand on change de local ou qu'on reprend un commerce.",
+        date="2026-12-01",
+        related=["remplacer-vieil-enregistreur", "cablage-reseau-local-pro"],
+        body="""
+<p>Reprendre un fonds de commerce, déménager dans un nouveau local, s'agrandir sur la boutique voisine : dans toutes ces situations, la question de la sécurité arrive vite. Faut-il garder les caméras et l'alarme laissées par le précédent occupant ? Peut-on emporter son propre matériel ? Que faire du réseau ? Quelques vérifications évitent de payer deux fois, ou de s'installer avec une protection dont on ne maîtrise pas les accès.</p>
+
+<h2>Cas n°1 : vous reprenez un local déjà équipé</h2>
+<p>Un local qui a déjà des caméras, une alarme et un câblage peut faire gagner beaucoup de temps. Mais une installation reprise en l'état pose aussi des questions de sécurité.</p>
+<ul>
+  <li><b>Qui a encore accès ?</b> L'ancien occupant, son installateur, d'anciens salariés peuvent avoir conservé des codes, des badges ou l'application des caméras.</li>
+  <li><b>Le matériel fonctionne-t-il ?</b> Disque de l'enregistreur, caméras, détecteurs, batterie de la centrale.</li>
+  <li><b>Est-il encore mis à jour ?</b> Un appareil abandonné par son fabricant reste vulnérable.</li>
+  <li><b>Est-il adapté à votre activité ?</b> Une installation pensée pour un autre métier ne protège pas forcément vos points sensibles.</li>
+</ul>
+<p>Dans tous les cas, la règle est la même : <b>réinitialiser tous les accès</b>. Nouveaux mots de passe, nouveaux codes d'alarme, badges désactivés, comptes de l'application supprimés, avant même d'ouvrir.</p>
+
+<h2>Cas n°2 : vous déménagez avec votre propre installation</h2>
+<p>Votre matériel peut souvent vous suivre, mais pas tout.</p>
+<ul>
+  <li><b>L'enregistreur, les caméras et la centrale d'alarme</b> se démontent et se réinstallent, s'ils sont en bon état.</li>
+  <li><b>Le câblage, lui, reste</b> dans les murs de l'ancien local : il faudra en prévoir un nouveau.</li>
+  <li><b>Le nombre et le type de caméras</b> doivent être revus selon la configuration du nouveau local.</li>
+  <li><b>Les détecteurs d'alarme</b> sont à replacer en fonction des nouveaux accès.</li>
+</ul>
+<p>Avant de démonter, exportez les images que vous devez conserver, par exemple dans le cadre d'une plainte en cours. Les autres enregistrements n'ont pas vocation à être gardés.</p>
+
+<h2>Cas n°3 : vous vous agrandissez</h2>
+<p>Un agrandissement est l'occasion de faire évoluer l'installation plutôt que d'en ajouter une seconde à côté :</p>
+<ul>
+  <li><b>Un seul enregistreur</b> et une seule application pour toutes les caméras.</li>
+  <li><b>Une seule alarme</b>, avec des zones qui couvrent l'ensemble des locaux.</li>
+  <li><b>Un réseau unifié</b>, avec une baie qui regroupe tout.</li>
+</ul>
+
+<h2>Le réseau : souvent le plus long à refaire</h2>
+<p>Dans un nouveau local, prévoyez le câblage <b>avant l'aménagement</b> : prises pour la caisse et les postes, câbles pour les caméras et les bornes Wi-Fi, emplacement de la baie. Une fois les cloisons et les faux plafonds posés, tout devient plus compliqué. Voir notre article sur le <a href="/conseils/cablage-reseau-local-pro">câblage réseau d'un local professionnel</a>.</p>
+<p>Pensez aussi à la ligne internet : un transfert ou une nouvelle installation peut prendre du temps, et sans internet, l'alarme et les caméras ne vous préviennent plus à distance.</p>
+
+<h2>Reprendre une vieille installation</h2>
+<p>Si les caméras du local sont anciennes mais les câbles en bon état, il est souvent possible de moderniser sans tout recâbler : nouvel enregistreur, caméras remplacées progressivement. Voir notre article <a href="/conseils/remplacer-vieil-enregistreur">remplacer un vieil enregistreur sans tout recâbler</a>.</p>
+
+<h2>Les démarches à refaire</h2>
+<ul>
+  <li><b>Les panneaux d'information</b> doivent être en place dans le nouveau local.</li>
+  <li><b>Les salariés</b> doivent être informés de la nouvelle installation.</li>
+  <li><b>Une autorisation préfectorale</b> obtenue pour un ancien local ne vaut pas forcément pour le nouveau.</li>
+  <li><b>Votre assureur</b> doit être informé du changement de local et des protections en place.</li>
+</ul>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Être accompagné lors du changement</h2>
+<p>Nous faisons le diagnostic d'une installation existante, réinitialisons les accès, démontons et réinstallons votre matériel ou préparons une installation neuve dans votre nouveau local, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir nos formules de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander une visite gratuite</a>.</p>
+"""),
 ]
