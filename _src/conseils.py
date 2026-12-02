@@ -2820,4 +2820,75 @@ ARTICLES = [
 <h2>Être accompagné lors du changement</h2>
 <p>Nous faisons le diagnostic d'une installation existante, réinitialisons les accès, démontons et réinstallons votre matériel ou préparons une installation neuve dans votre nouveau local, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir nos formules de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander une visite gratuite</a>.</p>
 """),
+    dict(
+        slug="securite-epicerie",
+        title="Épicerie et supérette de proximité : protéger les rayons, la caisse et l'équipe",
+        short="Épicerie de proximité",
+        seo="Sécurité d'une épicerie ou d'une supérette de proximité : caméras, alarme, caisse",
+        desc="Horaires étendus, produits de valeur en rayon, caisse très sollicitée, réserve et livraisons : comment sécuriser une épicerie ou une supérette de proximité.",
+        summary="Horaires tardifs, rayons très fréquentés, alcool et produits de valeur, souvent une seule personne en caisse : les priorités pour sécuriser une épicerie de quartier.",
+        date="2026-12-02",
+        related=["vol-a-l-etalage", "fermeture-du-soir"],
+        body="""
+<p>Une épicerie ou une supérette de proximité cumule plusieurs situations sensibles : des horaires souvent étendus jusqu'au soir, une seule personne en caisse à certains moments, des rayons où passent beaucoup de clients, des produits de valeur faciles à emporter, et une réserve qui reçoit des livraisons. Une installation bien pensée permet de protéger à la fois la marchandise, la caisse et l'équipe.</p>
+
+<h2>Les points sensibles d'une épicerie</h2>
+<ul>
+  <li><b>Les rayons de produits de valeur</b> : alcools, cafés, produits d'hygiène et de beauté, petits produits faciles à dissimuler.</li>
+  <li><b>La caisse</b>, avec beaucoup de petits paiements en espèces.</li>
+  <li><b>Les soirées</b>, quand la rue se vide et qu'une seule personne tient le magasin.</li>
+  <li><b>La réserve et la porte de service</b>, ouvertes lors des livraisons.</li>
+  <li><b>La fermeture</b>, avec la recette du jour.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ul>
+  <li><b>L'entrée</b>, à hauteur de visage, pour identifier chaque personne qui entre.</li>
+  <li><b>Les rayons sensibles</b>, en particulier ceux qui sont loin de la caisse.</li>
+  <li><b>La caisse</b>, en vue plongeante sur le comptoir et le tiroir.</li>
+  <li><b>La réserve et la porte de service</b>, pour les livraisons et les accès.</li>
+</ul>
+<p>Un <b>écran visible à l'entrée</b> qui affiche les images en direct a un fort effet dissuasif : chaque client voit qu'il est filmé. Des <b>miroirs</b> dans les angles morts aident aussi la personne en caisse à garder un œil sur les rayons.</p>
+
+<h2>Aménager pour limiter les vols</h2>
+<ol>
+  <li><b>Placer les produits les plus convoités près de la caisse</b> ou dans une vitrine fermée.</li>
+  <li><b>Garder une vue dégagée</b> depuis la caisse, avec des rayonnages pas trop hauts.</li>
+  <li><b>Éviter les présentoirs près de la sortie.</b></li>
+  <li><b>Dire bonjour à chaque client</b> : un client salué sait qu'il a été vu.</li>
+</ol>
+<p>Pour aller plus loin, voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a>.</p>
+
+<h2>Protéger la personne en caisse</h2>
+<ul>
+  <li><b>Un bouton d'alerte</b> sous le comptoir ou porté sur soi, pour prévenir discrètement en cas de menace.</li>
+  <li><b>Des retraits réguliers</b> pour limiter les espèces dans le tiroir.</li>
+  <li><b>Un coffre fixé</b> hors de la vue des clients.</li>
+  <li><b>La consigne de ne jamais résister</b> en cas d'agression : la sécurité passe avant la marchandise.</li>
+</ul>
+
+<h2>Une alarme pour les heures de fermeture</h2>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur l'entrée, la porte de service et la réserve.</li>
+  <li><b>Un détecteur de bris de vitre</b> sur la vitrine.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la boutique et la réserve.</li>
+  <li><b>Une batterie de secours et une carte SIM</b>, pour rester actif même en cas de coupure.</li>
+  <li><b>Un accès par salarié</b>, pour savoir qui ouvre et ferme le magasin.</li>
+</ul>
+
+<h2>La fermeture du soir</h2>
+<p>Dans une épicerie qui ferme tard, ce moment demande une routine précise : faire le tour du magasin, baisser le rideau avant de compter la caisse, regarder les abords avant de sortir, armer l'alarme. Notre article sur la <a href="/conseils/fermeture-du-soir">fermeture du soir</a> détaille ces étapes.</p>
+
+<h2>Les règles à respecter</h2>
+<ul>
+  <li><b>Un panneau visible</b> à l'entrée informe clients et salariés.</li>
+  <li><b>Une autorisation préfectorale</b> est en principe nécessaire pour filmer l'espace de vente.</li>
+  <li><b>Ne pas surveiller en permanence</b> un salarié à son poste, ni les vestiaires et zones de pause.</li>
+  <li><b>Limiter la durée de conservation</b> des images.</li>
+</ul>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Équiper votre épicerie</h2>
+<p>Nous installons caméras, écran dissuasif, alarme et bouton d'alerte dans les épiceries et supérettes, en intervenant aux heures qui gênent le moins votre activité, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
