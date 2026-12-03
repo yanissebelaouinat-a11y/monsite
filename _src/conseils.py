@@ -2894,4 +2894,61 @@ ARTICLES = [
 <h2>Équiper votre épicerie</h2>
 <p>Nous installons caméras, écran dissuasif, alarme et bouton d'alerte dans les épiceries et supérettes, en intervenant aux heures qui gênent le moins votre activité, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="exporter-images-plainte",
+        title="Après un vol : exporter et remettre les images de vos caméras",
+        short="Exporter les images",
+        seo="Exporter les images de vidéosurveillance après un vol ou une agression",
+        desc="Retrouver la bonne séquence, l'exporter avant qu'elle soit effacée, la remettre aux forces de l'ordre et ne pas la diffuser : la marche à suivre après un incident.",
+        summary="Le jour d'un vol, les images ne servent que si elles sont retrouvées, exportées à temps et remises correctement. La marche à suivre, étape par étape.",
+        date="2026-12-03",
+        related=["duree-conservation-images", "alarme-se-declenche-la-nuit"],
+        body="""
+<p>Une installation de vidéosurveillance montre toute son utilité le jour où il se passe quelque chose : un vol, une effraction, une agression, une dégradation. Mais encore faut-il retrouver la bonne séquence, l'exporter avant qu'elle ne soit effacée et la remettre correctement. Beaucoup de commerçants découvrent ces étapes dans l'urgence. Voici la marche à suivre.</p>
+
+<h2>1. Agir vite : l'enregistrement tourne en boucle</h2>
+<p>La plupart des enregistreurs écrasent les images les plus anciennes au fur et à mesure. Selon la durée de conservation réglée et la taille du disque, une séquence peut disparaître au bout de quelques jours. <b>Dès qu'un incident est constaté, la priorité est de sauvegarder les images</b>, avant même de réfléchir à la suite.</p>
+
+<h2>2. Retrouver la bonne séquence</h2>
+<ul>
+  <li><b>Notez l'heure approximative</b> de l'incident : alerte de l'alarme, dernier passage, constat à l'ouverture.</li>
+  <li><b>Utilisez la recherche par événement</b> de l'enregistreur ou de l'application : détection de mouvement, détection de personne, alarme.</li>
+  <li><b>Regardez toutes les caméras</b> sur la même période : l'entrée, la caisse, la réserve, l'extérieur.</li>
+  <li><b>Élargissez la plage horaire</b> : les repérages ont parfois lieu avant, et la fuite après.</li>
+</ul>
+
+<h2>3. Exporter correctement</h2>
+<ol>
+  <li><b>Exportez chaque caméra utile</b> sur la plage horaire complète, quelques minutes avant et après l'incident.</li>
+  <li><b>Utilisez la fonction d'export de l'enregistreur</b>, plutôt que de filmer l'écran avec un téléphone : la qualité et l'horodatage sont conservés.</li>
+  <li><b>Enregistrez sur une clé USB ou un disque dédié</b>, et gardez une seconde copie.</li>
+  <li><b>Ne modifiez pas les fichiers</b> : pas de découpage, de recadrage ni de filtre.</li>
+  <li><b>Vérifiez que la date et l'heure</b> de l'enregistreur sont justes, et notez tout décalage éventuel.</li>
+  <li><b>Notez ce que vous avez exporté</b> : caméras, plages horaires, date de l'export.</li>
+</ol>
+
+<h2>4. Porter plainte et remettre les images</h2>
+<p>Déposez plainte en mentionnant l'existence d'enregistrements. Les forces de l'ordre vous indiqueront comment les remettre : en apportant la clé, en leur donnant accès à l'enregistreur ou selon la procédure qu'ils demandent. Conservez une copie de votre côté.</p>
+<p>Les images sont aussi utiles pour votre <b>déclaration de sinistre</b> auprès de votre assureur.</p>
+
+<h2>5. Ne pas diffuser les images</h2>
+<p>La tentation est grande de publier la vidéo sur les réseaux sociaux pour retrouver l'auteur. C'est à éviter : la diffusion d'images de personnes identifiables est encadrée, peut se retourner contre vous et risque de gêner l'enquête. Les images doivent être remises aux autorités, pas rendues publiques.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles sur les images de vidéosurveillance, consultez cnil.fr, et pour le dépôt de plainte, service-public.fr.</p>
+
+<h2>6. Conserver les images le temps nécessaire</h2>
+<p>En dehors d'un incident, les images ne doivent être conservées que pendant une durée limitée. Mais une séquence extraite dans le cadre d'une plainte ou d'une procédure peut être gardée le temps de celle-ci. Voir notre article <a href="/conseils/duree-conservation-images">combien de temps garder les images</a>.</p>
+
+<h2>Préparer le jour où vous en aurez besoin</h2>
+<p>Le meilleur moment pour apprendre à exporter une séquence, c'est avant qu'il ne se passe quelque chose :</p>
+<ul>
+  <li><b>Faites un export test</b> une fois, pour savoir où se trouve la fonction et combien de temps cela prend.</li>
+  <li><b>Gardez une clé USB vide</b> près de l'enregistreur.</li>
+  <li><b>Vérifiez régulièrement l'heure</b> de l'enregistreur.</li>
+  <li><b>Assurez-vous que plusieurs personnes</b> savent faire un export, au cas où vous seriez absent.</li>
+</ul>
+<p>Et si l'incident se produit la nuit, la marche à suivre est détaillée dans notre article <a href="/conseils/alarme-se-declenche-la-nuit">votre alarme se déclenche la nuit</a>.</p>
+
+<h2>Être accompagné</h2>
+<p>Lors de la mise en service, nous vous montrons comment rechercher et exporter une séquence, et nous pouvons intervenir pour récupérer des images sur une installation existante, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir nos formules de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=maintenance">demander une intervention</a>.</p>
+"""),
 ]

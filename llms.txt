@@ -74,6 +74,7 @@
 - [Mots de passe et messagerie : protéger les comptes de votre entreprise](https://belaconnect.fr/conseils/proteger-comptes-entreprise): Un mot de passe réutilisé ou un faux e-mail suffit à bloquer une petite entreprise. Les règles simples pour protéger ses comptes au quotidien.
 - [Déménager ou reprendre un commerce : que faire de l'installation de sécurité ?](https://belaconnect.fr/conseils/demenager-commerce): Reprendre l'installation d'un autre, emporter la sienne ou tout refaire : les questions à se poser quand on change de local ou qu'on reprend un commerce.
 - [Épicerie et supérette de proximité : protéger les rayons, la caisse et l'équipe](https://belaconnect.fr/conseils/securite-epicerie): Horaires tardifs, rayons très fréquentés, alcool et produits de valeur, souvent une seule personne en caisse : les priorités pour sécuriser une épicerie de quartier.
+- [Après un vol : exporter et remettre les images de vos caméras](https://belaconnect.fr/conseils/exporter-images-plainte): Le jour d'un vol, les images ne servent que si elles sont retrouvées, exportées à temps et remises correctement. La marche à suivre, étape par étape.
 
 ## Informations utiles
 
