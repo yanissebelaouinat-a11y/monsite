@@ -2951,4 +2951,70 @@ ARTICLES = [
 <h2>Être accompagné</h2>
 <p>Lors de la mise en service, nous vous montrons comment rechercher et exporter une séquence, et nous pouvons intervenir pour récupérer des images sur une installation existante, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir nos formules de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=maintenance">demander une intervention</a>.</p>
 """),
+    dict(
+        slug="plusieurs-sites",
+        title="Plusieurs boutiques ou locaux : tout surveiller depuis une seule application",
+        short="Plusieurs sites",
+        seo="Gérer la sécurité de plusieurs commerces ou locaux depuis une seule application",
+        desc="Deux boutiques, un dépôt, un bureau : comment regrouper caméras, alarmes et accès de plusieurs sites dans une même application, avec des droits adaptés à chaque responsable.",
+        summary="Quand on gère plusieurs boutiques ou locaux, avoir une application par site devient vite ingérable. Comment tout regrouper sans perdre en sécurité.",
+        date="2026-12-04",
+        related=["controle-acces-badge", "cameras-a-distance"],
+        body="""
+<p>Ouvrir une deuxième boutique, ajouter un dépôt, louer un bureau à côté du magasin : beaucoup de commerçants finissent par gérer plusieurs sites. Et souvent, la sécurité s'est construite au fil du temps, avec un installateur différent, une application différente et des codes différents pour chaque local. Résultat : on ne regarde plus vraiment les caméras, on oublie quel code ouvre quoi, et les alertes arrivent de trois applications à la fois.</p>
+
+<h2>Les problèmes d'une sécurité éclatée</h2>
+<ul>
+  <li><b>Plusieurs applications</b> à ouvrir pour vérifier chaque site.</li>
+  <li><b>Des mots de passe et des codes</b> différents partout, souvent notés quelque part.</li>
+  <li><b>Des accès salariés</b> à gérer site par site, avec le risque d'en oublier un au départ d'un employé.</li>
+  <li><b>Des alertes</b> qui n'arrivent pas toutes aux mêmes personnes.</li>
+  <li><b>Des niveaux de protection</b> très inégaux d'un local à l'autre.</li>
+</ul>
+
+<h2>Regrouper dans une seule application</h2>
+<p>Avec un matériel homogène, il est possible de retrouver tous les sites dans <b>une seule application</b> :</p>
+<ul>
+  <li><b>Toutes les caméras</b>, classées par site, en direct et en enregistrement.</li>
+  <li><b>Toutes les alarmes</b>, avec leur état : armée, désarmée, en alerte.</li>
+  <li><b>Un historique commun</b> des événements : ouvertures, fermetures, alertes.</li>
+</ul>
+<p>Chaque site garde son propre enregistreur et sa propre centrale d'alarme : si internet tombe dans une boutique, elle continue d'enregistrer et de se protéger localement.</p>
+
+<h2>Des droits adaptés à chaque personne</h2>
+<p>Quand plusieurs personnes interviennent, tout le monde ne doit pas tout voir.</p>
+<ul>
+  <li><b>Le gérant</b> a accès à tous les sites.</li>
+  <li><b>Chaque responsable de boutique</b> n'accède qu'à la sienne.</li>
+  <li><b>Les salariés</b> ont un badge ou un code qui n'ouvre que les locaux où ils travaillent, aux horaires prévus.</li>
+  <li><b>Les accès se retirent</b> en un seul geste au départ d'un salarié, sur tous les sites.</li>
+</ul>
+<p>Voir notre article <a href="/conseils/controle-acces-badge">badge, code ou application</a> pour le contrôle des accès.</p>
+
+<h2>Les alertes : qui reçoit quoi ?</h2>
+<p>C'est souvent le point le plus négligé. Pour chaque site, il faut définir qui reçoit les alertes et à quels moments :</p>
+<ul>
+  <li><b>Le responsable du site</b>, qui connaît les lieux et peut se déplacer.</li>
+  <li><b>Le gérant</b>, en copie ou en second recours.</li>
+  <li><b>Des horaires</b> adaptés à chaque local : un dépôt fermé le week-end n'a pas les mêmes horaires qu'une boutique.</li>
+</ul>
+
+<h2>Harmoniser au fil du temps</h2>
+<p>Il n'est pas nécessaire de tout remplacer d'un coup. On peut :</p>
+<ol>
+  <li><b>Commencer par le site le plus exposé</b> ou le plus ancien.</li>
+  <li><b>Reprendre les installations existantes</b> quand le matériel le permet.</li>
+  <li><b>Ajouter les autres sites</b> progressivement, sur la même base.</li>
+</ol>
+
+<h2>La sécurité de l'accès à distance</h2>
+<p>Plus il y a de sites dans une application, plus il est important de bien protéger cet accès : mots de passe solides, double authentification, un compte par personne, mises à jour régulières. Voir notre article <a href="/conseils/cameras-a-distance">voir ses caméras à distance en sécurité</a>.</p>
+
+<h2>Les règles valent pour chaque site</h2>
+<p>Chaque local doit respecter ses propres obligations : panneaux d'information, information des salariés qui y travaillent, autorisation préfectorale pour les espaces ouverts au public, durée de conservation des images.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Regrouper vos sites avec nous</h2>
+<p>Nous faisons le point sur les installations de chacun de vos locaux, puis nous les harmonisons progressivement pour que vous gériez caméras, alarmes et accès depuis une seule application, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
