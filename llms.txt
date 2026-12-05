@@ -76,6 +76,7 @@
 - [Épicerie et supérette de proximité : protéger les rayons, la caisse et l'équipe](https://belaconnect.fr/conseils/securite-epicerie): Horaires tardifs, rayons très fréquentés, alcool et produits de valeur, souvent une seule personne en caisse : les priorités pour sécuriser une épicerie de quartier.
 - [Après un vol : exporter et remettre les images de vos caméras](https://belaconnect.fr/conseils/exporter-images-plainte): Le jour d'un vol, les images ne servent que si elles sont retrouvées, exportées à temps et remises correctement. La marche à suivre, étape par étape.
 - [Plusieurs boutiques ou locaux : tout surveiller depuis une seule application](https://belaconnect.fr/conseils/plusieurs-sites): Quand on gère plusieurs boutiques ou locaux, avoir une application par site devient vite ingérable. Comment tout regrouper sans perdre en sécurité.
+- [Boutique de vêtements : limiter les vols sans gêner les clients](https://belaconnect.fr/conseils/securite-boutique-vetements): Les vols en boutique de vêtements passent souvent par les cabines et les portants proches de la sortie. Comment s'organiser et où placer les caméras, dans le respect des clients.
 
 ## Informations utiles
 

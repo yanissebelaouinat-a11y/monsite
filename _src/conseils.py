@@ -3020,4 +3020,72 @@ ARTICLES = [
 <h2>Regrouper vos sites avec nous</h2>
 <p>Nous faisons le point sur les installations de chacun de vos locaux, puis nous les harmonisons progressivement pour que vous gériez caméras, alarmes et accès depuis une seule application, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-boutique-vetements",
+        title="Boutique de vêtements : limiter les vols sans gêner les clients",
+        short="Boutique de vêtements",
+        seo="Sécurité d'une boutique de vêtements : caméras, cabines d'essayage et vols",
+        desc="Cabines d'essayage, portants près de l'entrée, articles de valeur, caisse : comment protéger une boutique de prêt-à-porter ou d'accessoires sans jamais filmer ce qui ne doit pas l'être.",
+        summary="Les vols en boutique de vêtements passent souvent par les cabines et les portants proches de la sortie. Comment s'organiser et où placer les caméras, dans le respect des clients.",
+        date="2026-12-05",
+        related=["vol-a-l-etalage", "proteger-vitrine-devanture"],
+        body="""
+<p>Une boutique de vêtements, de chaussures ou d'accessoires a des points sensibles bien à elle : des articles faciles à superposer ou à glisser dans un sac, des cabines d'essayage où l'on ne peut pas tout voir, des portants qui débordent parfois jusqu'à l'entrée, et des pièces de valeur comme les sacs, les lunettes ou les bijoux fantaisie. Une bonne organisation, complétée par des caméras bien placées, réduit nettement la démarque sans transformer la boutique en lieu de surveillance.</p>
+
+<h2>Comment se passent les vols</h2>
+<ul>
+  <li><b>En cabine</b> : un article porté sous ses propres vêtements, une étiquette retirée.</li>
+  <li><b>Près de l'entrée</b> : un article pris sur un portant et emporté en quelques secondes.</li>
+  <li><b>Aux heures d'affluence</b>, quand le personnel est occupé en caisse ou en conseil.</li>
+  <li><b>En réserve</b>, si elle reste accessible ou mal surveillée.</li>
+</ul>
+
+<h2>Les cabines d'essayage : organiser plutôt que filmer</h2>
+<p>Les cabines d'essayage ne doivent <b>jamais</b> être filmées, ni l'intérieur, ni de façon à voir à l'intérieur. La protection passe donc par l'organisation :</p>
+<ul>
+  <li><b>Limiter le nombre d'articles</b> emportés en cabine, et les compter à l'entrée et à la sortie.</li>
+  <li><b>Remettre un jeton</b> ou une plaquette indiquant le nombre d'articles.</li>
+  <li><b>Placer l'accès aux cabines</b> à proximité de la caisse ou d'un poste de vente.</li>
+  <li><b>Filmer uniquement le couloir d'accès</b> aux cabines, à l'extérieur, sans aucune vue vers l'intérieur.</li>
+</ul>
+
+<h2>Aménager la surface de vente</h2>
+<ol>
+  <li><b>Éloigner les articles de valeur de la sortie</b>, ou les placer en vitrine fermée près de la caisse.</li>
+  <li><b>Éviter les portants juste à l'entrée</b>, faciles à vider en passant.</li>
+  <li><b>Garder des allées dégagées</b> et des présentoirs pas trop hauts.</li>
+  <li><b>Installer des miroirs</b> dans les angles morts.</li>
+  <li><b>Accueillir chaque client</b> : un client salué sait qu'il a été vu.</li>
+</ol>
+<p>Pour aller plus loin, voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a>.</p>
+
+<h2>Où placer les caméras</h2>
+<ul>
+  <li><b>L'entrée</b>, à hauteur de visage, pour identifier chaque personne qui entre et sort.</li>
+  <li><b>Les zones de valeur</b> : vitrine d'accessoires, présentoirs de sacs ou de lunettes.</li>
+  <li><b>Les allées principales</b>, en vue d'ensemble.</li>
+  <li><b>La caisse</b>, pour les encaissements et les échanges.</li>
+  <li><b>La réserve</b>, pour le stock et les livraisons.</li>
+</ul>
+<p>Un <b>écran visible à l'entrée</b> qui affiche les images en direct est souvent très dissuasif.</p>
+
+<h2>La vitrine et la nuit</h2>
+<p>Une vitrine de mode met souvent en valeur des pièces coûteuses. La nuit, un détecteur de bris de vitre, une sirène extérieure et une caméra tournée vers l'entrée protègent la façade. Voir notre article sur la <a href="/conseils/proteger-vitrine-devanture">protection de la vitrine et de la devanture</a>.</p>
+
+<h2>Les retours et les litiges</h2>
+<p>Les images de la caisse aident aussi à régler les désaccords : article rendu, échange contesté, paiement en doute. Elles permettent de vérifier ce qui s'est réellement passé, sans soupçonner l'équipe ni le client à tort.</p>
+
+<h2>Les règles à respecter</h2>
+<ul>
+  <li><b>Jamais de caméra dans les cabines</b>, les vestiaires ou les toilettes.</li>
+  <li><b>Un panneau visible</b> informe clients et salariés.</li>
+  <li><b>Une autorisation préfectorale</b> est en principe nécessaire pour filmer l'espace de vente.</li>
+  <li><b>Ne pas surveiller en permanence</b> un vendeur à son poste.</li>
+  <li><b>Ne pas fouiller un client</b> soupçonné de vol : seules les forces de l'ordre le peuvent.</li>
+</ul>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre boutique</h2>
+<p>Lors de la visite gratuite, nous repérons avec vous les angles morts et les zones sensibles, puis plaçons les caméras dans le respect de l'intimité de vos clients, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
+"""),
 ]
