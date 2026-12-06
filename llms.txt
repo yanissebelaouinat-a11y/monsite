@@ -77,6 +77,7 @@
 - [Après un vol : exporter et remettre les images de vos caméras](https://belaconnect.fr/conseils/exporter-images-plainte): Le jour d'un vol, les images ne servent que si elles sont retrouvées, exportées à temps et remises correctement. La marche à suivre, étape par étape.
 - [Plusieurs boutiques ou locaux : tout surveiller depuis une seule application](https://belaconnect.fr/conseils/plusieurs-sites): Quand on gère plusieurs boutiques ou locaux, avoir une application par site devient vite ingérable. Comment tout regrouper sans perdre en sécurité.
 - [Boutique de vêtements : limiter les vols sans gêner les clients](https://belaconnect.fr/conseils/securite-boutique-vetements): Les vols en boutique de vêtements passent souvent par les cabines et les portants proches de la sortie. Comment s'organiser et où placer les caméras, dans le respect des clients.
+- [Fuite d'eau, fumée, température : les détecteurs techniques reliés à l'alarme](https://belaconnect.fr/conseils/detecteurs-techniques): Une alarme ne sert pas qu'aux intrusions : reliée à quelques détecteurs techniques, elle peut aussi vous prévenir d'une fuite d'eau, d'une fumée ou d'une panne de froid.
 
 ## Informations utiles
 

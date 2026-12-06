@@ -3091,4 +3091,64 @@ ARTICLES = [
 <h2>Protéger votre boutique</h2>
 <p>Lors de la visite gratuite, nous repérons avec vous les angles morts et les zones sensibles, puis plaçons les caméras dans le respect de l'intimité de vos clients, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="detecteurs-techniques",
+        title="Fuite d'eau, fumée, température : les détecteurs techniques reliés à l'alarme",
+        short="Détecteurs techniques",
+        seo="Détecteurs de fuite d'eau, de fumée et de température reliés à l'alarme d'un commerce",
+        desc="Une fuite dans la réserve, un départ de fumée ou une chambre froide qui lâche la nuit : comment des détecteurs reliés à l'alarme vous préviennent sur votre téléphone, et leurs limites.",
+        summary="Une alarme ne sert pas qu'aux intrusions : reliée à quelques détecteurs techniques, elle peut aussi vous prévenir d'une fuite d'eau, d'une fumée ou d'une panne de froid.",
+        date="2026-12-06",
+        related=["alarme-commerce", "coupure-courant-internet"],
+        body="""
+<p>On pense à l'alarme pour se protéger des intrusions. Mais les sinistres qui coûtent cher à un commerce ne sont pas toujours des cambriolages : une canalisation qui fuit pendant un week-end, un appareil qui chauffe dans la réserve, une chambre froide qui tombe en panne la nuit. Reliés à la même centrale que l'alarme, quelques détecteurs techniques peuvent vous prévenir sur votre téléphone avant que les dégâts ne soient trop importants.</p>
+
+<h2>Le détecteur de fuite d'eau</h2>
+<p>Posé au sol, il réagit dès qu'il est en contact avec de l'eau.</p>
+<ul>
+  <li><b>Sous les points sensibles</b> : chauffe-eau, lave-vaisselle, machine à glaçons, évier de la réserve, arrivée d'eau.</li>
+  <li><b>Dans une réserve en sous-sol</b> ou une cave, exposée aux infiltrations.</li>
+  <li><b>Près de la baie informatique</b>, si une canalisation passe à proximité.</li>
+</ul>
+<p>Un dégât des eaux découvert le lundi matin après avoir coulé tout le week-end peut ruiner un stock. Une alerte le samedi soir permet de couper l'eau à temps.</p>
+
+<h2>Le détecteur de fumée relié</h2>
+<p>Un détecteur de fumée relié à la centrale envoie une alerte sur votre téléphone, même quand le local est fermé et que personne n'entend la sirène. C'est utile dans une réserve, un bureau, un local technique ou près d'appareils qui restent sous tension la nuit.</p>
+<p><b>Attention</b> : ce type de détecteur relié à l'alarme ne remplace en aucun cas les systèmes de sécurité incendie obligatoires dans certains établissements recevant du public, qui obéissent à une réglementation spécifique et sont installés par des professionnels de la sécurité incendie.</p>
+
+<h2>Le détecteur de température</h2>
+<ul>
+  <li><b>Chambre froide ou congélateur</b> : une alerte si la température remonte, avant que la marchandise ne soit perdue.</li>
+  <li><b>Local technique ou baie</b> : une alerte si la température monte trop, signe d'une ventilation en panne ou d'un appareil qui chauffe.</li>
+  <li><b>Local non chauffé</b> : une alerte en cas de gel, pour éviter les canalisations éclatées.</li>
+</ul>
+
+<h2>Pourquoi les relier à l'alarme</h2>
+<ul>
+  <li><b>Une seule application</b> pour les intrusions et les incidents techniques.</li>
+  <li><b>Une alerte immédiate</b> sur les téléphones choisis, de jour comme de nuit.</li>
+  <li><b>Une transmission qui continue</b> en cas de coupure d'internet, grâce à la carte SIM de la centrale, et de courant, grâce à sa batterie. Voir notre article sur les <a href="/conseils/coupure-courant-internet">coupures de courant et d'internet</a>.</li>
+  <li><b>Des caméras</b> qui permettent parfois de vérifier à distance ce qui se passe.</li>
+</ul>
+
+<h2>Bien choisir les emplacements</h2>
+<ol>
+  <li><b>Faites la liste des risques</b> propres à votre local : eau, froid, chaleur, appareils sous tension.</li>
+  <li><b>Placez les détecteurs au plus près</b> de la source de risque.</li>
+  <li><b>Décidez qui reçoit les alertes</b> et ce qu'il doit faire : couper l'eau, prévenir un dépanneur, se rendre sur place.</li>
+  <li><b>Indiquez où se trouvent</b> le robinet d'arrêt général et le tableau électrique.</li>
+</ol>
+
+<h2>Les limites à connaître</h2>
+<ul>
+  <li><b>Un détecteur prévient, il n'arrête pas le sinistre</b> : il faut que quelqu'un puisse réagir.</li>
+  <li><b>Les piles</b> des détecteurs sans fil doivent être surveillées.</li>
+  <li><b>Un test régulier</b> reste indispensable pour s'assurer que l'alerte arrive bien.</li>
+</ul>
+<p>Pour le reste de l'équipement d'une alarme, voir notre article sur les <a href="/conseils/alarme-commerce">détecteurs indispensables d'une alarme de commerce</a>.</p>
+<p class="small-note">Ces informations sont données à titre indicatif. Les obligations en matière de sécurité incendie dépendent du type d'établissement : renseignez-vous sur service-public.fr et auprès des services compétents.</p>
+
+<h2>Compléter votre alarme</h2>
+<p>Nous ajoutons des détecteurs de fuite d'eau, de fumée et de température à votre alarme, avec des alertes sur votre téléphone, en choisissant avec vous les emplacements utiles, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
