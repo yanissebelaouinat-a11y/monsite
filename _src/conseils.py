@@ -3139,6 +3139,9 @@ ARTICLES = [
   <li><b>Indiquez où se trouvent</b> le robinet d'arrêt général et le tableau électrique.</li>
 </ol>
 
+<h2>Pour quels commerces ?</h2>
+<p>Ces détecteurs sont particulièrement utiles dans les métiers qui conservent des produits frais ou des stocks sensibles : restaurants, boulangeries, épiceries, pharmacies, fleuristes. Ils le sont aussi dans les bureaux qui abritent une baie informatique ou des archives, et dans les commerces fermés plusieurs jours d'affilée, où un incident peut passer longtemps inaperçu.</p>
+
 <h2>Les limites à connaître</h2>
 <ul>
   <li><b>Un détecteur prévient, il n'arrête pas le sinistre</b> : il faut que quelqu'un puisse réagir.</li>
