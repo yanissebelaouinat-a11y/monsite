@@ -3206,6 +3206,9 @@ ARTICLES = [
   <li><b>Varier les horaires et trajets</b> pour déposer la recette.</li>
 </ol>
 
+<h2>Former l'équipe</h2>
+<p>Chaque personne qui tient le comptoir doit savoir où se trouve le bouton d'alerte, comment armer et désarmer l'alarme, et comment retrouver une séquence vidéo. Une courte fiche affichée dans la réserve, avec les bons réflexes et les numéros utiles, aide beaucoup quand il faut réagir vite.</p>
+
 <h2>L'assurance</h2>
 <p>Les contrats des commerces exposés prévoient souvent des exigences précises en matière d'alarme ou de protection. Vérifiez-les avant l'installation, pour adapter le matériel à ce que votre contrat demande. Voir notre article <a href="/conseils/videosurveillance-et-assurance">vidéosurveillance, alarme et assurance</a>.</p>
 
