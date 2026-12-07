@@ -3154,4 +3154,71 @@ ARTICLES = [
 <h2>Compléter votre alarme</h2>
 <p>Nous ajoutons des détecteurs de fuite d'eau, de fumée et de température à votre alarme, avec des alertes sur votre téléphone, en choisissant avec vous les emplacements utiles, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-tabac-presse",
+        title="Tabac-presse : protéger un commerce très exposé",
+        short="Tabac-presse",
+        seo="Sécurité d'un tabac-presse : caméras, alarme, caisse et bouton d'alerte",
+        desc="Produits de valeur derrière le comptoir, nombreuses espèces, ouverture tôt et fermeture tard : les priorités pour sécuriser un tabac-presse, une maison de la presse ou un relais de proximité.",
+        summary="Stock de valeur, beaucoup d'espèces, horaires étendus : un tabac-presse cumule les risques. Les équipements et les réflexes qui protègent le commerce et l'équipe.",
+        date="2026-12-07",
+        related=["bouton-alerte-agression", "proteger-la-caisse"],
+        body="""
+<p>Un tabac-presse fait partie des commerces de proximité les plus exposés. Le stock rangé derrière le comptoir a une forte valeur et se revend facilement, les encaissements en espèces sont nombreux, l'ouverture se fait souvent très tôt et la fermeture parfois tard. Les cambrioleurs comme les auteurs de vols avec violence le savent. Une protection sérieuse doit donc couvrir à la fois la nuit, la journée et la sécurité des personnes.</p>
+
+<h2>Les risques propres au tabac-presse</h2>
+<ul>
+  <li><b>Le cambriolage de nuit</b>, souvent rapide et ciblé sur le stock de valeur.</li>
+  <li><b>Le vol avec menace</b> à la caisse, en particulier à l'ouverture ou à la fermeture.</li>
+  <li><b>Le vol à l'étalage</b> sur la presse, la papeterie et les petits articles.</li>
+  <li><b>Les litiges</b> de rendu de monnaie ou de paiement.</li>
+</ul>
+
+<h2>La nuit : retarder et détecter</h2>
+<p>Face à un cambriolage, l'objectif est de détecter l'intrusion le plus tôt possible et de la rendre la plus difficile possible.</p>
+<ul>
+  <li><b>Une alarme complète</b> : détecteurs d'ouverture sur toutes les portes, détecteur de bris de vitre ou de choc sur la vitrine et le rideau, détecteurs de mouvement dans la boutique et la réserve.</li>
+  <li><b>Une sirène intérieure puissante</b> et une sirène extérieure visible.</li>
+  <li><b>Une transmission doublée</b>, internet et carte SIM, avec une batterie de secours, pour que l'alerte parte même si la ligne est coupée.</li>
+  <li><b>Des caméras</b> sur l'entrée, le comptoir et la réserve, consultables à distance au moment de l'alerte.</li>
+  <li><b>Le stock de valeur à l'abri</b>, dans un meuble ou une réserve fermés, plutôt qu'exposé.</li>
+</ul>
+
+<h2>La journée : protéger le comptoir</h2>
+<ul>
+  <li><b>Une caméra face aux clients</b>, à hauteur de visage, à l'entrée.</li>
+  <li><b>Une caméra en vue plongeante</b> sur le comptoir et la caisse.</li>
+  <li><b>Un écran visible</b> qui affiche les images en direct, très dissuasif.</li>
+  <li><b>Des retraits réguliers</b> et un coffre fixé hors de vue.</li>
+</ul>
+<p>Voir notre article sur la <a href="/conseils/proteger-la-caisse">protection de la caisse</a>.</p>
+
+<h2>La sécurité de la personne au comptoir</h2>
+<p>C'est la priorité. Un <b>bouton d'alerte</b> fixé sous le comptoir ou porté sur soi permet de prévenir discrètement en cas de menace, sans geste visible. Relié à l'alarme, il envoie une alerte silencieuse aux personnes choisies, ou à un service de télésurveillance si vous en avez un. Voir notre article sur le <a href="/conseils/bouton-alerte-agression">bouton d'alerte</a>.</p>
+<p>La consigne reste toujours la même : ne jamais résister, ne jamais poursuivre, et appeler le 17 dès que le danger est passé.</p>
+
+<h2>L'ouverture et la fermeture</h2>
+<ol>
+  <li><b>Vérifier les abords</b> grâce à une caméra extérieure avant d'ouvrir ou de sortir.</li>
+  <li><b>Ne pas ouvrir seul</b> quand c'est possible, surtout tôt le matin.</li>
+  <li><b>Lever le rideau seulement</b> une fois prêt à accueillir les clients.</li>
+  <li><b>Compter la caisse</b> rideau baissé, hors de vue de la rue.</li>
+  <li><b>Varier les horaires et trajets</b> pour déposer la recette.</li>
+</ol>
+
+<h2>L'assurance</h2>
+<p>Les contrats des commerces exposés prévoient souvent des exigences précises en matière d'alarme ou de protection. Vérifiez-les avant l'installation, pour adapter le matériel à ce que votre contrat demande. Voir notre article <a href="/conseils/videosurveillance-et-assurance">vidéosurveillance, alarme et assurance</a>.</p>
+
+<h2>Les règles à respecter</h2>
+<ul>
+  <li><b>Un panneau visible</b> informe clients et salariés.</li>
+  <li><b>Une autorisation préfectorale</b> est en principe nécessaire pour filmer la boutique.</li>
+  <li><b>Ne pas filmer en permanence</b> un salarié à son poste.</li>
+  <li><b>Limiter la durée de conservation</b> des images.</li>
+</ul>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles officielles, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Sécuriser votre tabac-presse</h2>
+<p>Nous installons alarme, caméras, écran dissuasif et bouton d'alerte, en tenant compte des exigences de votre assureur, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
