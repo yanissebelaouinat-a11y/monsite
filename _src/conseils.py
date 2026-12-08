@@ -3224,4 +3224,70 @@ ARTICLES = [
 <h2>Sécuriser votre tabac-presse</h2>
 <p>Nous installons alarme, caméras, écran dissuasif et bouton d'alerte, en tenant compte des exigences de votre assureur, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="nouveau-poste-travail",
+        title="Nouvel ordinateur au bureau : bien préparer un poste de travail",
+        short="Nouveau poste de travail",
+        seo="Préparer un nouveau poste de travail en entreprise : comptes, sécurité, sauvegardes",
+        desc="Arrivée d'un salarié, remplacement d'un vieil ordinateur : les étapes pour mettre en service un poste de travail propre, sécurisé et relié au réseau de l'entreprise.",
+        summary="Un ordinateur sorti du carton n'est pas prêt pour travailler. Comptes, mises à jour, sauvegardes, réseau : les étapes pour un poste de travail fiable dès le premier jour.",
+        date="2026-12-08",
+        related=["proteger-comptes-entreprise", "sauvegardes-3-2-1"],
+        body="""
+<p>L'arrivée d'un nouveau salarié ou le remplacement d'un ordinateur qui a fait son temps semble simple : on sort la machine du carton, on la branche, et c'est parti. En pratique, un poste de travail mal préparé crée des problèmes pendant des mois : fichiers éparpillés, mots de passe partagés, absence de sauvegarde, imprimante introuvable. Quelques étapes bien faites dès le départ évitent tout cela.</p>
+
+<h2>1. Créer un compte propre à la personne</h2>
+<ul>
+  <li><b>Un compte utilisateur nominatif</b> sur l'ordinateur, et non un compte « bureau » partagé.</li>
+  <li><b>Des droits limités</b> : l'utilisateur travaille sans être administrateur de la machine, ce qui limite l'installation de logiciels douteux.</li>
+  <li><b>Un mot de passe solide</b> et, quand c'est possible, un déverrouillage rapide par code ou empreinte.</li>
+  <li><b>Une adresse e-mail professionnelle</b> au nom de la personne ou de sa fonction.</li>
+</ul>
+
+<h2>2. Mettre à jour avant tout</h2>
+<p>Un ordinateur neuf a souvent passé plusieurs mois en stock : il n'a pas les dernières mises à jour de sécurité. La première étape consiste à installer toutes les mises à jour du système, puis à activer les mises à jour automatiques.</p>
+
+<h2>3. Retirer le superflu, installer l'utile</h2>
+<ul>
+  <li><b>Désinstaller les logiciels préinstallés</b> inutiles, qui ralentissent la machine.</li>
+  <li><b>Installer les logiciels de travail</b> : bureautique, logiciel métier, navigateur à jour.</li>
+  <li><b>Vérifier la protection</b> contre les logiciels malveillants intégrée au système.</li>
+</ul>
+
+<h2>4. Le relier correctement au réseau</h2>
+<ul>
+  <li><b>En câble</b> pour un poste fixe, quand une prise réseau est disponible : c'est plus stable et plus rapide.</li>
+  <li><b>Sur le réseau professionnel</b>, jamais sur le Wi-Fi réservé aux clients.</li>
+  <li><b>Avec accès</b> aux imprimantes et aux dossiers partagés dont la personne a besoin, et seulement ceux-là.</li>
+</ul>
+<p>Si le réseau du bureau est lent ou instable, voir notre article <a href="/conseils/reseau-lent-entreprise">internet lent au bureau</a>.</p>
+
+<h2>5. Organiser les fichiers et les sauvegardes</h2>
+<p>Les documents de travail ne doivent pas rester uniquement sur le bureau de l'ordinateur. Ils doivent être enregistrés dans un dossier partagé ou un espace qui est <b>sauvegardé automatiquement</b>. Si l'ordinateur tombe en panne ou est volé, rien n'est perdu. Voir notre article sur la <a href="/conseils/sauvegardes-3-2-1">règle des sauvegardes 3-2-1</a>.</p>
+
+<h2>6. Protéger un ordinateur portable</h2>
+<ul>
+  <li><b>Activer le chiffrement du disque</b> : en cas de vol, les données restent illisibles.</li>
+  <li><b>Verrouiller automatiquement l'écran</b> après quelques minutes d'inactivité.</li>
+  <li><b>Activer la double authentification</b> sur la messagerie et les services en ligne. Voir notre article sur la <a href="/conseils/proteger-comptes-entreprise">protection des comptes</a>.</li>
+</ul>
+
+<h2>7. Récupérer les données de l'ancien poste</h2>
+<p>Lors d'un remplacement, il faut transférer les fichiers utiles, les favoris, les signatures de messagerie et les réglages importants. Puis l'ancien ordinateur doit être <b>effacé proprement</b> avant d'être donné, revendu ou recyclé : une simple suppression des fichiers ne suffit pas, ils peuvent être récupérés.</p>
+
+<h2>8. Le jour du départ d'un salarié</h2>
+<ol>
+  <li><b>Désactiver son compte</b> et ses accès aux services en ligne.</li>
+  <li><b>Récupérer le matériel</b> : ordinateur, badge, clés.</li>
+  <li><b>Transférer ses fichiers et sa messagerie</b> à la personne qui reprend ses dossiers.</li>
+  <li><b>Changer les mots de passe partagés</b> qu'il connaissait.</li>
+</ol>
+
+<h2>Une fiche par poste</h2>
+<p>Pour chaque ordinateur, notez l'utilisateur, la date de mise en service, les logiciels installés et l'emplacement des sauvegardes. Cette fiche simple fait gagner beaucoup de temps le jour d'une panne ou d'un remplacement.</p>
+<p class="small-note">Ces informations sont données à titre indicatif. Pour les recommandations officielles sur la sécurité informatique des petites entreprises, consultez cybermalveillance.gouv.fr.</p>
+
+<h2>Préparer vos postes avec nous</h2>
+<p>Nous préparons et installons les postes de travail, les relions au réseau, mettons en place les sauvegardes et transférons les données des anciens ordinateurs, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
+"""),
 ]
