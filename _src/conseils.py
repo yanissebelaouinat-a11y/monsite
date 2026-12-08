@@ -3283,6 +3283,9 @@ ARTICLES = [
   <li><b>Changer les mots de passe partagés</b> qu'il connaissait.</li>
 </ol>
 
+<h2>Le poste de travail et l'imprimante</h2>
+<p>L'imprimante partagée est souvent la source de petites pertes de temps au quotidien. Mieux vaut la relier au réseau par câble, lui donner une adresse fixe et l'installer une fois pour toutes sur chaque poste, plutôt que de la brancher successivement sur différents ordinateurs.</p>
+
 <h2>Une fiche par poste</h2>
 <p>Pour chaque ordinateur, notez l'utilisateur, la date de mise en service, les logiciels installés et l'emplacement des sauvegardes. Cette fiche simple fait gagner beaucoup de temps le jour d'une panne ou d'un remplacement.</p>
 <p class="small-note">Ces informations sont données à titre indicatif. Pour les recommandations officielles sur la sécurité informatique des petites entreprises, consultez cybermalveillance.gouv.fr.</p>
