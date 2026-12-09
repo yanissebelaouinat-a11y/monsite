@@ -3293,4 +3293,65 @@ ARTICLES = [
 <h2>Préparer vos postes avec nous</h2>
 <p>Nous préparons et installons les postes de travail, les relions au réseau, mettons en place les sauvegardes et transférons les données des anciens ordinateurs, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="bornes-wifi-professionnelles",
+        title="Wi-Fi professionnel : bien placer les bornes pour couvrir tous vos locaux",
+        short="Bornes Wi-Fi",
+        seo="Installer un Wi-Fi professionnel : nombre et emplacement des bornes",
+        desc="Zones blanches, connexion qui décroche en passant d'une pièce à l'autre : comment choisir le nombre et l'emplacement des bornes Wi-Fi d'un commerce, d'un restaurant ou d'un bureau.",
+        summary="Un Wi-Fi qui couvre tout le local sans coupure, ça se prépare : nombre de bornes, emplacement, câblage et réglages.",
+        date="2026-12-09",
+        related=["wifi-clients-separe", "reseau-lent-entreprise"],
+        body="""
+<p>Dans un commerce, un restaurant ou un bureau, le Wi-Fi sert à beaucoup de choses : la caisse et le terminal de paiement, les tablettes de prise de commande, les ordinateurs portables, les téléphones de l'équipe et souvent le Wi-Fi offert aux clients. Quand il décroche au fond de la salle, dans la réserve ou à l'étage, c'est toute l'activité qui ralentit. Un Wi-Fi fiable repose sur un principe simple : <b>plusieurs bornes bien placées</b> plutôt qu'une box qui essaie de tout couvrir.</p>
+
+<h2>Pourquoi la box ne suffit pas</h2>
+<p>La box de l'opérateur est conçue pour un logement, pas pour un local professionnel. Placée près de l'arrivée de la ligne, souvent dans un coin ou un placard, elle couvre mal les pièces éloignées. Les murs épais, les cloisons métalliques, les vitrines, les chambres froides et les étages affaiblissent encore le signal.</p>
+
+<h2>Combien de bornes faut-il ?</h2>
+<p>Il n'y a pas de chiffre universel : tout dépend de la surface, des matériaux et du nombre d'appareils connectés en même temps. Quelques repères :</p>
+<ul>
+  <li><b>Une borne par grande pièce ou par zone</b> séparée par des murs épais.</li>
+  <li><b>Une borne par étage</b>, le signal traversant mal les planchers.</li>
+  <li><b>Une borne supplémentaire</b> dans les zones très fréquentées : salle de restaurant pleine, espace d'attente, open space.</li>
+  <li><b>Une borne extérieure</b> si une terrasse doit être couverte.</li>
+</ul>
+
+<h2>Où placer les bornes</h2>
+<ol>
+  <li><b>En hauteur, idéalement au plafond</b>, au centre de la zone à couvrir.</li>
+  <li><b>Loin des obstacles métalliques</b> : armoires, rayonnages, chambres froides.</li>
+  <li><b>Dans l'espace à couvrir</b>, pas dans un placard ou derrière un meuble.</li>
+  <li><b>Avec un léger chevauchement</b> entre les zones couvertes, pour passer d'une borne à l'autre sans coupure.</li>
+</ol>
+
+<h2>Relier les bornes par câble</h2>
+<p>Les répéteurs Wi-Fi qui se branchent sur une prise électrique et relaient le signal sans fil sont tentants, mais ils divisent le débit et rendent la connexion instable. Des bornes professionnelles <b>reliées par câble réseau</b> au switch de la baie offrent un débit stable en tout point. La plupart peuvent même être alimentées directement par le câble réseau, sans prise électrique à côté. Voir notre article sur le <a href="/conseils/camera-wifi-ou-poe">PoE, l'alimentation par le câble réseau</a>.</p>
+
+<h2>Un seul réseau, sans coupure</h2>
+<p>Avec des bornes professionnelles, tout le local diffuse <b>le même nom de réseau</b>. Un téléphone ou une tablette passe automatiquement d'une borne à l'autre en se déplaçant, sans perdre la connexion : indispensable pour une tablette de prise de commande ou un terminal de paiement mobile.</p>
+
+<h2>Séparer les usages</h2>
+<p>Les mêmes bornes peuvent diffuser plusieurs réseaux bien séparés :</p>
+<ul>
+  <li><b>Le réseau professionnel</b>, pour la caisse, les postes et les appareils de l'équipe.</li>
+  <li><b>Le réseau des clients</b>, isolé, avec une limite de débit par appareil.</li>
+</ul>
+<p>Voir notre article <a href="/conseils/wifi-clients-separe">pourquoi séparer le Wi-Fi des clients</a>.</p>
+
+<h2>Les réglages qui font la différence</h2>
+<ul>
+  <li><b>Les canaux</b> choisis pour éviter les interférences avec les réseaux voisins, nombreux dans les rues commerçantes.</li>
+  <li><b>La puissance</b> de chaque borne ajustée pour éviter qu'elles se gênent entre elles.</li>
+  <li><b>Les mises à jour</b> des bornes, pour la sécurité.</li>
+  <li><b>Une gestion centralisée</b>, pour tout surveiller et régler depuis un seul endroit.</li>
+</ul>
+
+<h2>Vérifier la couverture</h2>
+<p>Une fois les bornes posées, il faut faire le tour du local avec un téléphone ou un ordinateur pour vérifier le signal et le débit dans chaque zone : réserve, toilettes, terrasse, étage. Les points faibles se corrigent en déplaçant une borne ou en en ajoutant une.</p>
+<p class="small-note">Ces informations sont données à titre indicatif. Un professionnel qui fournit un accès Wi-Fi au public peut avoir des obligations particulières : renseignez-vous sur service-public.fr.</p>
+
+<h2>Installer votre Wi-Fi avec nous</h2>
+<p>Nous étudions votre local, posons des bornes professionnelles reliées par câble, séparons le réseau des clients et vérifions la couverture pièce par pièce, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
+"""),
 ]

@@ -80,6 +80,7 @@
 - [Fuite d'eau, fumée, température : les détecteurs techniques reliés à l'alarme](https://belaconnect.fr/conseils/detecteurs-techniques): Une alarme ne sert pas qu'aux intrusions : reliée à quelques détecteurs techniques, elle peut aussi vous prévenir d'une fuite d'eau, d'une fumée ou d'une panne de froid.
 - [Tabac-presse : protéger un commerce très exposé](https://belaconnect.fr/conseils/securite-tabac-presse): Stock de valeur, beaucoup d'espèces, horaires étendus : un tabac-presse cumule les risques. Les équipements et les réflexes qui protègent le commerce et l'équipe.
 - [Nouvel ordinateur au bureau : bien préparer un poste de travail](https://belaconnect.fr/conseils/nouveau-poste-travail): Un ordinateur sorti du carton n'est pas prêt pour travailler. Comptes, mises à jour, sauvegardes, réseau : les étapes pour un poste de travail fiable dès le premier jour.
+- [Wi-Fi professionnel : bien placer les bornes pour couvrir tous vos locaux](https://belaconnect.fr/conseils/bornes-wifi-professionnelles): Un Wi-Fi qui couvre tout le local sans coupure, ça se prépare : nombre de bornes, emplacement, câblage et réglages.
 
 ## Informations utiles
 
