@@ -3354,4 +3354,60 @@ ARTICLES = [
 <h2>Installer votre Wi-Fi avec nous</h2>
 <p>Nous étudions votre local, posons des bornes professionnelles reliées par câble, séparons le réseau des clients et vérifions la couverture pièce par pièce, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre informatique et réseau</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="cameras-voie-publique",
+        title="Caméras extérieures : protéger vos abords sans filmer la rue ni les voisins",
+        short="Rue et voisins",
+        seo="Caméra extérieure d'un commerce : peut-on filmer la rue ou les voisins ?",
+        desc="Façade, entrée, parking : comment orienter les caméras extérieures d'un commerce pour protéger ses abords sans filmer la voie publique ni les propriétés voisines.",
+        summary="Une caméra extérieure doit protéger vos accès, pas filmer le trottoir d'en face ou la fenêtre du voisin. Comment bien la cadrer pour rester dans les règles.",
+        date="2026-12-10",
+        related=["camera-interieure-exterieure", "panneau-videosurveillance"],
+        body="""
+<p>Une caméra extérieure est souvent la plus utile d'une installation : elle voit arriver les personnes, surveille la vitrine la nuit, garde un œil sur le parking ou la cour. Mais placée sans précaution, elle peut aussi filmer le trottoir, la rue, la terrasse du commerce voisin ou les fenêtres d'un immeuble. C'est à éviter, à la fois pour respecter la vie privée des autres et pour rester dans les règles.</p>
+
+<h2>Le principe : filmer chez vous</h2>
+<p>Un commerçant ou une entreprise peut filmer <b>ses propres locaux et ses propres accès</b> : sa porte, sa vitrine, sa cour, son parking privé. La surveillance de la voie publique, elle, relève en principe des autorités. Une caméra privée ne doit donc pas avoir pour but de filmer la rue, le trottoir ou les propriétés voisines.</p>
+<p>En pratique, il est souvent impossible de filmer une entrée sans qu'un petit bout de trottoir apparaisse dans l'image. L'important est que cette part reste <b>limitée au strict nécessaire</b> pour protéger l'accès.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Bien cadrer une caméra de façade</h2>
+<ol>
+  <li><b>Orientez la caméra vers votre entrée</b> plutôt que vers la rue : plongeante, le long de la façade.</li>
+  <li><b>Réduisez l'angle de vue</b> à la zone utile : un objectif à focale variable permet d'ajuster finement le cadrage.</li>
+  <li><b>Évitez les fenêtres et balcons</b> des immeubles voisins dans le champ.</li>
+  <li><b>Vérifiez l'image de nuit</b> : l'infrarouge peut porter plus loin qu'on ne le pense.</li>
+</ol>
+
+<h2>Les masques de confidentialité</h2>
+<p>La plupart des caméras professionnelles permettent de <b>masquer des zones de l'image</b> : un rectangle noir est appliqué sur une fenêtre voisine, une partie du trottoir ou l'entrée d'un autre commerce. Ces zones ne sont ni affichées ni enregistrées. C'est une solution simple quand la caméra ne peut pas être orientée autrement.</p>
+
+<h2>Cour, parking et accès partagés</h2>
+<ul>
+  <li><b>Un parking ou une cour privés</b> peuvent être filmés, en informant les personnes par un panneau.</li>
+  <li><b>Un accès partagé</b> avec d'autres locaux, une cour commune ou un passage de copropriété demande plus de précautions : il faut en général l'accord des autres occupants ou de la copropriété.</li>
+  <li><b>Les parties communes d'un immeuble</b> relèvent d'une décision de la copropriété. Voir notre article sur la <a href="/conseils/videosurveillance-copropriete">vidéosurveillance en copropriété</a>.</li>
+</ul>
+
+<h2>Informer par un panneau</h2>
+<p>Les personnes qui entrent dans le champ des caméras doivent en être informées par un panneau visible, placé avant la zone filmée. Voir notre article sur le <a href="/conseils/panneau-videosurveillance">panneau de vidéosurveillance</a>.</p>
+
+<h2>Et si un voisin s'inquiète ?</h2>
+<p>Il arrive qu'un voisin ou un commerçant d'à côté s'interroge en voyant une nouvelle caméra. Le plus simple est souvent de lui montrer ce que filme réellement la caméra, et d'appliquer un masque sur la zone qui le concerne si besoin. Une installation bien cadrée dès le départ évite la plupart de ces situations.</p>
+
+<h2>Choisir le bon matériel pour l'extérieur</h2>
+<p>Pour l'extérieur, il faut aussi un boîtier étanche, résistant aux chocs et adapté au soleil et à l'humidité. Voir notre article <a href="/conseils/camera-interieure-exterieure">caméra intérieure ou extérieure</a>.</p>
+
+<h2>Les bonnes pratiques à retenir</h2>
+<ul>
+  <li><b>Filmer vos accès</b>, pas l'espace public.</li>
+  <li><b>Réduire le champ</b> au strict nécessaire.</li>
+  <li><b>Masquer</b> les zones qui ne vous concernent pas.</li>
+  <li><b>Informer</b> par un panneau.</li>
+  <li><b>Limiter la durée de conservation</b> et l'accès aux images.</li>
+</ul>
+
+<h2>Des caméras bien cadrées</h2>
+<p>Lors de l'installation, nous orientons et réglons chaque caméra extérieure pour protéger vos accès sans filmer la rue ni les voisins, et nous appliquons les masques nécessaires, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
+"""),
 ]
