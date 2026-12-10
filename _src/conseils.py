@@ -3395,6 +3395,9 @@ ARTICLES = [
 <h2>Et si un voisin s'inquiète ?</h2>
 <p>Il arrive qu'un voisin ou un commerçant d'à côté s'interroge en voyant une nouvelle caméra. Le plus simple est souvent de lui montrer ce que filme réellement la caméra, et d'appliquer un masque sur la zone qui le concerne si besoin. Une installation bien cadrée dès le départ évite la plupart de ces situations.</p>
 
+<h2>Revoir le cadrage dans le temps</h2>
+<p>Un cadrage n'est pas figé : une caméra peut bouger après un coup de vent ou un choc, un arbre peut pousser, un nouveau voisin peut s'installer. Jetez un œil aux images de temps en temps pour vérifier que le champ couvre toujours vos accès, et seulement eux. Un contrôle lors de l'entretien de l'installation permet de corriger un angle ou d'ajuster un masque si besoin.</p>
+
 <h2>Choisir le bon matériel pour l'extérieur</h2>
 <p>Pour l'extérieur, il faut aussi un boîtier étanche, résistant aux chocs et adapté au soleil et à l'humidité. Voir notre article <a href="/conseils/camera-interieure-exterieure">caméra intérieure ou extérieure</a>.</p>
 
