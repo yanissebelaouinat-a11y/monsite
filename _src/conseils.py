@@ -3413,4 +3413,62 @@ ARTICLES = [
 <h2>Des caméras bien cadrées</h2>
 <p>Lors de l'installation, nous orientons et réglons chaque caméra extérieure pour protéger vos accès sans filmer la rue ni les voisins, et nous appliquons les masques nécessaires, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="acces-aux-images",
+        title="Vidéosurveillance : qui peut regarder les images de votre commerce ?",
+        short="Accès aux images",
+        seo="Qui peut voir les images de vidéosurveillance d'un commerce ?",
+        desc="Gérant, salariés, prestataire, personne filmée : qui peut consulter les images de vidéosurveillance d'un commerce, et comment organiser les accès simplement.",
+        summary="Les images de vos caméras ne doivent pas être visibles par tout le monde. Comment décider qui y a accès, créer des comptes séparés et répondre à une demande d'accès.",
+        date="2026-12-11",
+        related=["duree-conservation-images", "exporter-images-plainte"],
+        body="""
+<p>Une fois les caméras installées, une question revient souvent : qui a le droit de regarder les images ? Le gérant, bien sûr. Mais qu'en est-il d'un responsable de magasin, d'un salarié de confiance, d'un associé ou d'un prestataire ? Et que faire si un client ou un salarié demande à voir les images où il apparaît ? Organiser les accès dès le départ évite bien des maladresses.</p>
+
+<h2>Le principe : seulement les personnes qui en ont besoin</h2>
+<p>Les images de vidéosurveillance sont des données personnelles : on y reconnaît des clients, des salariés, des livreurs. Elles ne doivent être consultées que par <b>les personnes habilitées</b>, c'est-à-dire celles qui en ont réellement besoin pour leur fonction : en général le gérant, et parfois un responsable désigné.</p>
+<p>Un écran de visualisation posé à la vue de tous dans l'arrière-boutique, ou un code d'accès partagé par toute l'équipe, ne respectent pas ce principe.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Un compte par personne, avec les bons droits</h2>
+<p>Les enregistreurs et applications professionnels permettent de créer <b>plusieurs comptes utilisateurs</b>, chacun avec ses propres droits. C'est la meilleure façon d'organiser les accès :</p>
+<ul>
+  <li><b>Le compte administrateur</b> : réservé au gérant, il permet de tout régler (caméras, enregistrement, comptes).</li>
+  <li><b>Un compte de consultation</b> : pour un responsable, il permet de voir le direct et de relire les enregistrements, sans pouvoir modifier les réglages.</li>
+  <li><b>Un compte limité au direct</b> : utile si un salarié doit surveiller l'entrée ou une réserve, sans accès aux enregistrements.</li>
+</ul>
+<p>Chaque personne a son propre identifiant et son propre mot de passe. Le jour où quelqu'un quitte l'entreprise, il suffit de supprimer son compte, sans changer le code de tout le monde.</p>
+
+<h2>Protéger l'accès</h2>
+<ol>
+  <li><b>Changez le mot de passe par défaut</b> de l'enregistreur dès l'installation.</li>
+  <li><b>Choisissez des mots de passe longs</b> et différents pour chaque compte.</li>
+  <li><b>Verrouillez l'écran de visualisation</b> ou placez-le dans un bureau fermé.</li>
+  <li><b>Activez la double authentification</b> sur l'application mobile quand elle est proposée.</li>
+  <li><b>Consultez le journal des connexions</b> si l'enregistreur en propose un : il indique qui s'est connecté et quand.</li>
+</ol>
+<p>Pour l'accès depuis votre téléphone, voir notre article sur l'<a href="/conseils/cameras-a-distance">accès à distance en sécurité</a>.</p>
+
+<h2>Et le prestataire ?</h2>
+<p>L'installateur ou la personne qui assure la maintenance peut avoir besoin d'accéder au système pour un réglage ou une mise à jour. Cet accès doit rester ponctuel et encadré : un compte technique que vous pouvez désactiver, ou une intervention faite en votre présence. Vous restez maître de votre installation et de vos codes.</p>
+
+<h2>Les forces de l'ordre</h2>
+<p>En cas de vol ou d'incident, les images peuvent être remises aux forces de l'ordre dans le cadre d'une plainte ou à leur demande. Il est alors utile de savoir exporter rapidement la bonne séquence. Voir notre article sur l'<a href="/conseils/exporter-images-plainte">export des images pour une plainte</a>. En revanche, les images ne doivent pas être diffusées ailleurs, par exemple sur les réseaux sociaux.</p>
+
+<h2>Quand une personne filmée demande à voir les images</h2>
+<p>Une personne filmée, client ou salarié, peut en principe demander à accéder aux images où elle apparaît. Quelques réflexes :</p>
+<ul>
+  <li><b>Notez la demande</b> et la date à laquelle elle vous parvient.</li>
+  <li><b>Vérifiez que les images existent encore</b> : passé la durée de conservation, elles ont été effacées automatiquement.</li>
+  <li><b>Veillez à ne pas exposer d'autres personnes</b> : les autres personnes visibles peuvent devoir être masquées.</li>
+  <li><b>En cas de doute</b>, renseignez-vous sur cnil.fr avant de répondre.</li>
+</ul>
+<p>Pour la durée pendant laquelle les images peuvent être gardées, voir notre article sur la <a href="/conseils/duree-conservation-images">durée de conservation des images</a>.</p>
+
+<h2>Les salariés doivent être informés</h2>
+<p>Si des salariés sont filmés, ils doivent être informés de la présence des caméras, de leur but et des personnes qui peuvent consulter les images. Voir notre article sur ce qu'il est possible de <a href="/conseils/filmer-ses-salaries">filmer ou non au travail</a>.</p>
+
+<h2>Des accès bien organisés dès l'installation</h2>
+<p>Lors de la mise en service, nous créons les comptes dont vous avez besoin, avec les bons droits pour chacun, nous changeons les codes par défaut et nous vous montrons comment ajouter ou retirer un accès, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
+"""),
 ]
