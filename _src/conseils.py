@@ -3471,4 +3471,67 @@ ARTICLES = [
 <h2>Des accès bien organisés dès l'installation</h2>
 <p>Lors de la mise en service, nous créons les comptes dont vous avez besoin, avec les bons droits pour chacun, nous changeons les codes par défaut et nous vous montrons comment ajouter ou retirer un accès, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-caviste",
+        title="Sécurité d'une cave à vin : protéger vos bouteilles, votre stock et votre caisse",
+        short="Cave à vin",
+        seo="Sécurité d'une cave à vin : caméras, alarme et protection du stock",
+        desc="Bouteilles de valeur, réserve, caisse, livraisons : comment protéger une cave à vin ou une épicerie fine avec des caméras bien placées et une alarme adaptée.",
+        summary="Une cave à vin concentre beaucoup de valeur dans peu de place. Les points à surveiller et les bons réflexes pour protéger la boutique, la réserve et la caisse.",
+        date="2026-12-12",
+        related=["vol-a-l-etalage", "proteger-la-caisse"],
+        body="""
+<p>Une cave à vin a un profil particulier : beaucoup de valeur sur peu de mètres carrés, des bouteilles faciles à glisser dans un sac, une réserve souvent pleine avant les fêtes et des livraisons régulières. Les cavistes et les épiceries fines sont donc exposés à la fois au vol à l'étalage en journée et à l'intrusion la nuit. Voici les points à surveiller et les solutions qui fonctionnent bien.</p>
+
+<h2>Les risques propres à une cave</h2>
+<ul>
+  <li><b>Le vol à l'étalage</b> : une bouteille de valeur disparaît vite, surtout dans les rayons éloignés du comptoir.</li>
+  <li><b>Le vol par diversion</b> : une personne occupe le caviste pendant qu'une autre se sert.</li>
+  <li><b>L'intrusion de nuit</b> : la réserve et les bouteilles haut de gamme attirent les cambrioleurs.</li>
+  <li><b>Les écarts de stock</b> : à la livraison, lors des mises en rayon ou en réserve.</li>
+  <li><b>La caisse</b>, comme dans tout commerce.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages à hauteur de porte, pour identifier chaque personne qui entre.</li>
+  <li><b>Les rayons des bouteilles de valeur</b> : une caméra qui couvre les allées et les angles morts, notamment ceux qui ne sont pas visibles depuis le comptoir.</li>
+  <li><b>La vitrine ou l'armoire à grands crus</b> si vous en avez une, avec une vue rapprochée.</li>
+  <li><b>La caisse</b> : en plongée, vers le comptoir et le tiroir, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>La réserve et l'accès de livraison</b> : pour garder une trace des entrées et sorties de marchandise.</li>
+</ol>
+<p>Un écran visible depuis l'entrée, qui montre que la boutique est filmée, a aussi un effet dissuasif. Pour aller plus loin sur ce sujet, voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a>.</p>
+
+<h2>Organiser la boutique contre le vol</h2>
+<p>La technique ne fait pas tout. Quelques choix d'aménagement limitent beaucoup les tentations :</p>
+<ul>
+  <li><b>Les bouteilles les plus chères</b> près du comptoir, dans une vitrine fermée ou en hauteur.</li>
+  <li><b>Des rayons pas trop hauts</b>, pour garder une vue sur toute la boutique depuis la caisse.</li>
+  <li><b>Un miroir</b> dans les angles difficiles à voir.</li>
+  <li><b>Un mot d'accueil</b> à chaque client qui entre : on vole moins quand on se sait remarqué.</li>
+</ul>
+
+<h2>La nuit : une alarme bien pensée</h2>
+<p>Une cave contient souvent plus de valeur qu'il n'y paraît, surtout en fin d'année. Une alarme adaptée comprend en général :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte d'entrée, la porte de la réserve et l'accès de livraison.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la boutique et dans la réserve.</li>
+  <li><b>Une sirène intérieure</b> puissante, qui fait fuir rapidement.</li>
+  <li><b>Une alerte sur votre téléphone</b>, pour être prévenu immédiatement et vérifier sur les caméras.</li>
+</ul>
+<p>Voir notre article sur l'<a href="/conseils/alarme-commerce">alarme pour commerce</a>.</p>
+
+<h2>La cave et la température</h2>
+<p>Si vous stockez des vins dans une cave climatisée ou une armoire de conservation, une panne de climatisation peut abîmer une partie du stock sans que personne ne s'en aperçoive. Un détecteur de température qui vous alerte en cas d'écart peut être utile. Voir notre article sur les <a href="/conseils/detecteurs-techniques">détecteurs techniques</a>.</p>
+
+<h2>Les livraisons et la réserve</h2>
+<p>Les écarts de stock viennent souvent des moments de manutention : livraison réceptionnée trop vite, cartons laissés près de la porte, réserve ouverte pendant le service. Une caméra sur l'accès de livraison permet de vérifier après coup ce qui est entré ou sorti. Fermez la réserve à clé pendant les heures d'ouverture, et ne laissez pas de cartons pleins en vue depuis la rue.</p>
+
+<h2>Informer et respecter les règles</h2>
+<p>Les clients doivent être informés par un panneau à l'entrée, et vos salariés doivent être informés de la présence des caméras. Les caméras ne doivent pas filmer en permanence un poste de travail.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre cave</h2>
+<p>Nous étudions avec vous l'implantation de la boutique et de la réserve, puis nous installons les caméras et l'alarme adaptées à votre cave, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
