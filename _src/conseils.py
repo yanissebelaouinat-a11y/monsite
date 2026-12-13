@@ -3534,4 +3534,52 @@ ARTICLES = [
 <h2>Protéger votre cave</h2>
 <p>Nous étudions avec vous l'implantation de la boutique et de la réserve, puis nous installons les caméras et l'alarme adaptées à votre cave, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securiser-box-internet",
+        title="Box internet du commerce : les réglages à vérifier pour sécuriser votre réseau",
+        short="Box internet",
+        seo="Sécuriser la box internet d'un commerce : les réglages essentiels",
+        desc="Mot de passe d'administration, Wi-Fi, ports ouverts, mises à jour : les réglages de la box internet à vérifier pour protéger le réseau de votre commerce.",
+        summary="La box internet relie votre caisse, vos caméras et vos ordinateurs au reste du monde. Les réglages simples à vérifier pour qu'elle ne devienne pas un point faible.",
+        date="2026-12-13",
+        related=["wifi-clients-separe", "proteger-comptes-entreprise"],
+        body="""
+<p>Dans la plupart des commerces, la box internet est installée le jour de l'ouverture de la ligne, puis on n'y touche plus. Pourtant, c'est par elle que passent la caisse, le terminal de paiement, les caméras, les ordinateurs et parfois le Wi-Fi des clients. Une box mal réglée peut laisser une porte ouverte sur tout votre réseau. Voici les réglages à vérifier, sans avoir besoin d'être informaticien.</p>
+
+<h2>1. Le mot de passe d'administration</h2>
+<p>Chaque box a une interface de gestion protégée par un mot de passe. Sur certains modèles, ce mot de passe est encore celui d'origine, parfois imprimé sur une étiquette collée sous la box, à la vue de tous. Changez-le pour un mot de passe long et unique, et notez-le dans un endroit sûr.</p>
+
+<h2>2. Le Wi-Fi : nom, clé et chiffrement</h2>
+<ul>
+  <li><b>Changez la clé Wi-Fi d'origine</b>, surtout si elle est inscrite sur la box et que des clients ou des livreurs peuvent la voir.</li>
+  <li><b>Utilisez le chiffrement le plus récent</b> proposé par la box, et évitez les anciens modes de sécurité.</li>
+  <li><b>Donnez au réseau un nom neutre</b>, qui ne permet pas de deviner le modèle de la box.</li>
+  <li><b>Désactivez le bouton d'appairage rapide</b> s'il n'est pas utilisé : il permet de se connecter sans connaître la clé.</li>
+</ul>
+
+<h2>3. Séparer le Wi-Fi des clients</h2>
+<p>Si vous proposez le Wi-Fi à vos clients, il ne doit jamais être le même réseau que celui de votre caisse ou de vos caméras. La plupart des box proposent un réseau invité, mais il reste limité. Pour un vrai Wi-Fi client, voir notre article sur le <a href="/conseils/wifi-clients-separe">Wi-Fi client séparé du réseau de l'entreprise</a>.</p>
+
+<h2>4. Les ports ouverts et les redirections</h2>
+<p>Pour voir les caméras à distance, il arrivait souvent qu'on « ouvre des ports » sur la box. Ces redirections exposent directement un appareil à internet. Vérifiez dans l'interface de la box la liste des redirections de ports : chaque règle doit avoir une raison connue. Supprimez celles qui ne servent plus ou dont personne ne sait à quoi elles correspondent.</p>
+<p>Désactivez aussi l'ouverture automatique de ports par les appareils, souvent activée par défaut. Pour l'accès aux caméras depuis votre téléphone, il existe des solutions plus sûres : voir notre article sur l'<a href="/conseils/cameras-a-distance">accès à distance en sécurité</a>.</p>
+
+<h2>5. Les mises à jour</h2>
+<p>Les box se mettent souvent à jour toutes seules, mais pas toujours. Vérifiez la version du logiciel dans l'interface. Si vous avez ajouté un routeur ou un pare-feu derrière la box, lui aussi doit être tenu à jour.</p>
+
+<h2>6. L'accès à distance à la box</h2>
+<p>Certaines box permettent de se connecter à leur interface depuis internet. Sauf besoin précis, cette option doit être désactivée : la gestion de la box doit se faire depuis l'intérieur du commerce.</p>
+
+<h2>7. Les appareils connectés</h2>
+<p>L'interface de la box affiche la liste des appareils connectés. Jetez-y un œil de temps en temps : si un appareil inconnu apparaît sur le réseau de l'entreprise, changez la clé Wi-Fi. C'est aussi l'occasion de donner un nom clair à chaque appareil : caisse, terminal, enregistreur, poste du bureau.</p>
+
+<h2>8. Prévoir les coupures</h2>
+<p>Si la box s'arrête, la caisse, le terminal et les caméras à distance peuvent s'arrêter aussi. Branchez-la sur un onduleur avec l'enregistreur, et pensez à une connexion de secours si votre activité en dépend. Voir notre article sur les <a href="/conseils/coupure-courant-internet">coupures de courant et d'internet</a>.</p>
+
+<h2>Quand faire appel à un professionnel</h2>
+<p>Ces réglages couvrent l'essentiel. Mais dès que le réseau compte plusieurs postes, des caméras, une caisse et un Wi-Fi client, un équipement dédié derrière la box, avec des réseaux bien séparés, devient plus adapté qu'une box seule. Pensez aussi à garder les accès de la box dans un endroit sûr, avec vos autres mots de passe : voir notre article sur la <a href="/conseils/proteger-comptes-entreprise">protection des comptes de l'entreprise</a>.</p>
+
+<h2>Un réseau bien réglé</h2>
+<p>Nous vérifions les réglages de votre box, supprimons les accès inutiles et, si besoin, installons un réseau séparé pour la caisse, les caméras et le Wi-Fi client, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
+"""),
 ]
