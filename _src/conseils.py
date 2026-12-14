@@ -3582,4 +3582,67 @@ ARTICLES = [
 <h2>Un réseau bien réglé</h2>
 <p>Nous vérifions les réglages de votre box, supprimons les accès inutiles et, si besoin, installons un réseau séparé pour la caisse, les caméras et le Wi-Fi client, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-boutique-telephonie",
+        title="Boutique de téléphonie et d'électronique : protéger des produits petits et chers",
+        short="Téléphonie",
+        seo="Sécurité d'une boutique de téléphonie : caméras, alarme et vitrine",
+        desc="Téléphones, accessoires, ordinateurs, réparations : comment protéger une boutique de téléphonie ou d'électronique contre le vol, de jour comme de nuit.",
+        summary="Des produits de grande valeur, faciles à cacher et à revendre : une boutique de téléphonie est une cible de choix. Les bons réflexes et l'équipement adapté.",
+        date="2026-12-14",
+        related=["vol-a-l-etalage", "proteger-vitrine-devanture"],
+        body="""
+<p>Une boutique de téléphonie, de réparation ou d'électronique concentre des produits <b>petits, chers et faciles à revendre</b> : téléphones, tablettes, écouteurs, montres connectées, accessoires. C'est exactement ce que recherchent les voleurs, en journée comme la nuit. Bien organiser la boutique et l'équiper correctement réduit nettement les risques.</p>
+
+<h2>Les risques propres à ce type de commerce</h2>
+<ul>
+  <li><b>Le vol sur présentoir</b> : un appareil de démonstration arraché ou un accessoire glissé dans une poche.</li>
+  <li><b>Le vol par diversion</b> : plusieurs personnes entrent ensemble, l'une occupe le vendeur pendant que les autres se servent.</li>
+  <li><b>Le vol à l'arraché</b> : un appareil demandé « pour voir » puis emporté en courant.</li>
+  <li><b>L'intrusion de nuit</b>, parfois par la vitrine.</li>
+  <li><b>Les appareils confiés en réparation</b> : ils ne vous appartiennent pas, et leur perte pose un vrai problème vis-à-vis du client.</li>
+</ul>
+
+<h2>Organiser la boutique</h2>
+<ul>
+  <li><b>Exposez des appareils de démonstration</b> fixés sur des supports antivol, jamais le stock réel.</li>
+  <li><b>Gardez le stock en réserve fermée</b> ou dans des tiroirs verrouillés derrière le comptoir.</li>
+  <li><b>Placez les petits accessoires de valeur</b> derrière le comptoir ou dans une vitrine fermée.</li>
+  <li><b>Ne remettez qu'un appareil à la fois</b> à un client, et gardez une vue sur la porte.</li>
+  <li><b>Rangez les appareils en réparation</b> dans un meuble fermé, avec une étiquette pour chacun.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages à hauteur de porte. En cas de vol rapide, c'est souvent l'image la plus utile.</li>
+  <li><b>Les présentoirs et tables de démonstration</b> : une vue large qui couvre toute la surface de vente.</li>
+  <li><b>Le comptoir</b> : pour voir les échanges avec les clients et les appareils manipulés, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>L'atelier de réparation et la réserve</b> : pour garder une trace des appareils déposés et repris.</li>
+  <li><b>La vitrine, de l'extérieur</b> : pour la nuit, cadrée sur la devanture sans filmer la rue.</li>
+</ol>
+<p>Choisissez une résolution suffisante pour reconnaître un visage à l'entrée. Voir notre article sur la <a href="/conseils/resolution-camera">résolution des caméras</a>.</p>
+
+<h2>La nuit : alarme et vitrine</h2>
+<p>La nuit, les cambrioleurs visent souvent la vitrine ou la porte. Une alarme adaptée comprend :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte et la réserve.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la boutique et l'atelier.</li>
+  <li><b>Des détecteurs de bris de vitre</b> si la vitrine est grande.</li>
+  <li><b>Une sirène puissante</b> et une <b>alerte sur votre téléphone</b>.</li>
+</ul>
+<p>Le soir, videz la vitrine des produits de valeur : une vitrine vide n'attire personne. Voir notre article sur la <a href="/conseils/proteger-vitrine-devanture">protection de la vitrine et de la devanture</a>.</p>
+
+<h2>Le réseau de la boutique</h2>
+<p>Une boutique de téléphonie utilise souvent un Wi-Fi pour configurer les appareils des clients. Ce réseau doit être séparé de celui de la caisse et des caméras. Voir notre article sur le <a href="/conseils/wifi-clients-separe">Wi-Fi client séparé</a>.</p>
+
+<h2>En cas de vol</h2>
+<p>Notez l'heure exacte, exportez rapidement la séquence vidéo et portez plainte. Les images d'entrée et du comptoir sont les plus utiles. Voir notre article sur l'<a href="/conseils/exporter-images-plainte">export des images pour une plainte</a>.</p>
+
+<h2>Informer les clients et les salariés</h2>
+<p>Un panneau à l'entrée informe les clients qu'ils sont filmés. Les salariés doivent aussi être informés, et les caméras ne doivent pas filmer en permanence un poste de travail.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre boutique</h2>
+<p>Nous étudions avec vous la disposition de la boutique, du comptoir et de l'atelier, puis nous installons les caméras et l'alarme adaptées, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
