@@ -3645,4 +3645,67 @@ ARTICLES = [
 <h2>Protéger votre boutique</h2>
 <p>Nous étudions avec vous la disposition de la boutique, du comptoir et de l'atelier, puis nous installons les caméras et l'alarme adaptées, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-salle-de-sport",
+        title="Salle de sport : caméras, contrôle d'accès et alarme, ce qu'il faut prévoir",
+        short="Salle de sport",
+        seo="Sécurité d'une salle de sport : vidéosurveillance, badges et alarme",
+        desc="Accueil, plateau, vestiaires, horaires étendus : comment sécuriser une salle de sport ou un studio avec des caméras bien placées, un contrôle d'accès et une alarme.",
+        summary="Une salle de sport accueille beaucoup de monde, parfois sans personnel sur place. Ce qu'on peut filmer, ce qu'on ne doit jamais filmer, et comment gérer les accès.",
+        date="2026-12-15",
+        related=["controle-acces-badge", "filmer-ses-salaries"],
+        body="""
+<p>Une salle de sport, un studio de yoga ou de danse, un club de fitness : ces lieux accueillent de nombreuses personnes chaque jour, avec du matériel coûteux, des casiers, une caisse ou un comptoir, et parfois des horaires très larges, voire un accès sans personnel sur place. La sécurité doit protéger le matériel et les adhérents, tout en respectant strictement leur intimité.</p>
+
+<h2>Les points sensibles d'une salle</h2>
+<ul>
+  <li><b>L'entrée et l'accueil</b> : qui entre, à quelle heure, avec quel droit d'accès.</li>
+  <li><b>Le plateau et le matériel</b> : machines, haltères, petit matériel qui peut disparaître ou être abîmé.</li>
+  <li><b>Les casiers</b> : vols dans les affaires des adhérents.</li>
+  <li><b>Le comptoir</b> : caisse, boissons, compléments ou accessoires à la vente.</li>
+  <li><b>Les issues de secours</b> : une porte laissée ouverte permet d'entrer sans passer par l'accueil.</li>
+  <li><b>La nuit</b> : intrusion dans une salle fermée.</li>
+</ul>
+
+<h2>Ce qu'on peut filmer, et ce qu'on ne filme jamais</h2>
+<p>Des caméras peuvent couvrir l'entrée, l'accueil, le plateau de musculation, les couloirs et l'accès aux casiers, pour la sécurité des biens et des personnes. En revanche, <b>les vestiaires, les douches et les toilettes ne doivent jamais être filmés</b> : ce sont des lieux d'intimité. Une caméra placée dans un couloir ne doit pas non plus voir l'intérieur d'un vestiaire quand la porte s'ouvre.</p>
+<p>Les salariés et les coachs doivent être informés de la présence des caméras, qui ne doivent pas servir à les surveiller en permanence. Voir notre article sur ce qu'il est possible de <a href="/conseils/filmer-ses-salaries">filmer ou non au travail</a>.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages au passage de la porte ou du portillon.</li>
+  <li><b>L'accueil et le comptoir</b> : en plongée, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>Le plateau</b> : une ou plusieurs vues larges qui couvrent les zones de machines.</li>
+  <li><b>Le couloir des casiers</b>, s'il est séparé des vestiaires : il permet de vérifier après coup qui s'est approché d'un casier.</li>
+  <li><b>Les issues de secours</b>, côté intérieur, pour repérer une porte forcée ou laissée ouverte.</li>
+</ol>
+<p>Un panneau à l'entrée informe les adhérents qu'ils sont filmés. Voir notre article sur le <a href="/conseils/panneau-videosurveillance">panneau de vidéosurveillance</a>.</p>
+
+<h2>Le contrôle d'accès</h2>
+<p>Pour une salle aux horaires étendus, le contrôle d'accès est souvent l'équipement le plus utile. Chaque adhérent dispose d'un badge ou d'un code personnel qui ouvre la porte pendant les horaires autorisés. Les avantages :</p>
+<ul>
+  <li><b>Fin de l'abonnement = fin de l'accès</b> : il suffit de désactiver le badge.</li>
+  <li><b>Un historique des passages</b> en cas de problème.</li>
+  <li><b>Des horaires par profil</b> : adhérents, coachs, personnel d'entretien.</li>
+  <li><b>Pas de clés à reproduire</b> ni de code partagé par tout le monde.</li>
+</ul>
+<p>Voir notre article sur le <a href="/conseils/controle-acces-badge">contrôle d'accès par badge</a>.</p>
+
+<h2>La nuit et les heures sans personnel</h2>
+<p>Quand la salle est fermée, une alarme avec des détecteurs d'ouverture sur les portes et issues de secours, des détecteurs de mouvement et une alerte sur votre téléphone protège le matériel. Si la salle est ouverte sans personnel, prévoyez aussi un moyen pour les adhérents de signaler un problème, et vérifiez régulièrement que les issues de secours sont bien fermées de l'extérieur.</p>
+
+<h2>Le réseau et le Wi-Fi</h2>
+<p>Les adhérents apprécient souvent un Wi-Fi, mais il doit être séparé du réseau qui relie la caisse, le contrôle d'accès et les caméras. Voir notre article sur le <a href="/conseils/wifi-clients-separe">Wi-Fi client séparé</a>.</p>
+
+<h2>Les casiers : quelques conseils simples</h2>
+<ul>
+  <li>Proposez des casiers qui ferment correctement, à cadenas ou à code.</li>
+  <li>Rappelez par affichage de ne pas laisser d'objets de valeur visibles.</li>
+  <li>Placez les casiers dans une zone visible, de préférence dans le champ d'une caméra de couloir plutôt que dans le vestiaire.</li>
+</ul>
+
+<h2>Sécuriser votre salle</h2>
+<p>Nous étudions avec vous l'implantation de la salle pour placer les caméras sans jamais toucher aux zones d'intimité, puis nous installons le contrôle d'accès et l'alarme adaptés, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
