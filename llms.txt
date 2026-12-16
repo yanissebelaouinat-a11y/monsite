@@ -87,6 +87,7 @@
 - [Box internet du commerce : les réglages à vérifier pour sécuriser votre réseau](https://belaconnect.fr/conseils/securiser-box-internet): La box internet relie votre caisse, vos caméras et vos ordinateurs au reste du monde. Les réglages simples à vérifier pour qu'elle ne devienne pas un point faible.
 - [Boutique de téléphonie et d'électronique : protéger des produits petits et chers](https://belaconnect.fr/conseils/securite-boutique-telephonie): Des produits de grande valeur, faciles à cacher et à revendre : une boutique de téléphonie est une cible de choix. Les bons réflexes et l'équipement adapté.
 - [Salle de sport : caméras, contrôle d'accès et alarme, ce qu'il faut prévoir](https://belaconnect.fr/conseils/securite-salle-de-sport): Une salle de sport accueille beaucoup de monde, parfois sans personnel sur place. Ce qu'on peut filmer, ce qu'on ne doit jamais filmer, et comment gérer les accès.
+- [Partager les fichiers dans une petite entreprise : clé USB, dossier partagé ou stockage en ligne ?](https://belaconnect.fr/conseils/partage-fichiers-bureau): Des fichiers éparpillés sur plusieurs ordinateurs et des clés USB qui circulent : un classique des petites entreprises. Les solutions pour partager proprement et en sécurité.
 
 ## Informations utiles
 

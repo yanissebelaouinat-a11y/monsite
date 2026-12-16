@@ -3708,4 +3708,66 @@ ARTICLES = [
 <h2>Sécuriser votre salle</h2>
 <p>Nous étudions avec vous l'implantation de la salle pour placer les caméras sans jamais toucher aux zones d'intimité, puis nous installons le contrôle d'accès et l'alarme adaptés, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="partage-fichiers-bureau",
+        title="Partager les fichiers dans une petite entreprise : clé USB, dossier partagé ou stockage en ligne ?",
+        short="Partage de fichiers",
+        seo="Partager des fichiers dans une petite entreprise : les bonnes solutions",
+        desc="Devis, factures, photos, documents clients : comment partager les fichiers entre les postes d'une petite entreprise ou d'un commerce sans perdre de données ni les exposer.",
+        summary="Des fichiers éparpillés sur plusieurs ordinateurs et des clés USB qui circulent : un classique des petites entreprises. Les solutions pour partager proprement et en sécurité.",
+        date="2026-12-16",
+        related=["sauvegardes-3-2-1", "nouveau-poste-travail"],
+        body="""
+<p>Dans beaucoup de petites entreprises, les fichiers vivent un peu partout : les devis sur l'ordinateur du bureau, les factures sur celui de la comptabilité, les photos sur un téléphone, et une clé USB qui passe de main en main pour faire le lien. Ça fonctionne, jusqu'au jour où un ordinateur tombe en panne, où la clé se perd, ou où deux personnes modifient le même document chacune de leur côté. Mettre en place un vrai partage de fichiers est souvent simple, et change le quotidien.</p>
+
+<h2>Les problèmes d'une organisation improvisée</h2>
+<ul>
+  <li><b>Plusieurs versions du même document</b>, et personne ne sait laquelle est la bonne.</li>
+  <li><b>Des fichiers perdus</b> quand un ordinateur tombe en panne ou est remplacé.</li>
+  <li><b>Une clé USB perdue</b> avec des documents clients ou des données personnelles.</li>
+  <li><b>Pas de sauvegarde</b>, ou une sauvegarde qui ne couvre qu'un seul poste.</li>
+  <li><b>Des accès trop larges</b> : tout le monde voit tout, y compris les documents sensibles.</li>
+</ul>
+
+<h2>Solution 1 : un dossier partagé sur le réseau local</h2>
+<p>Un petit serveur de fichiers, ou un boîtier de stockage réseau, est installé dans le local et relié au réseau. Chaque poste y accède comme à un dossier normal.</p>
+<ul>
+  <li><b>Avantages</b> : rapide, les fichiers restent dans vos locaux, fonctionne même si internet est coupé, gestion fine des droits par dossier.</li>
+  <li><b>Limites</b> : l'accès depuis l'extérieur demande une configuration sécurisée, et le boîtier doit lui-même être sauvegardé ailleurs.</li>
+</ul>
+<p>C'est souvent la bonne solution pour un bureau ou un commerce où tout le monde travaille sur place, avec des fichiers lourds comme des photos ou des plans.</p>
+
+<h2>Solution 2 : le stockage en ligne</h2>
+<p>Les fichiers sont stockés chez un prestataire en ligne et synchronisés sur chaque poste et sur les téléphones.</p>
+<ul>
+  <li><b>Avantages</b> : accessible partout, pratique pour travailler à distance ou depuis plusieurs sites, rien à installer dans le local.</li>
+  <li><b>Limites</b> : dépend de la connexion internet, abonnement par utilisateur, et il faut choisir un prestataire sérieux et bien protéger les comptes.</li>
+</ul>
+<p>Pensez à vérifier où sont hébergées les données si vous stockez des informations personnelles sur vos clients ou vos patients.</p>
+<p class="small-note">Ces informations sont données à titre indicatif. Pour les règles sur les données personnelles, consultez cnil.fr.</p>
+
+<h2>Solution 3 : un mélange des deux</h2>
+<p>Beaucoup d'entreprises combinent un dossier partagé sur place pour le travail quotidien et une copie en ligne pour la sauvegarde et l'accès à distance. C'est souvent le meilleur compromis entre rapidité, sécurité et souplesse.</p>
+
+<h2>Organiser les dossiers et les droits</h2>
+<p>Quelle que soit la solution, une bonne organisation fait la différence :</p>
+<ol>
+  <li><b>Une arborescence simple</b> et commune : Clients, Fournisseurs, Comptabilité, Administratif, Photos.</li>
+  <li><b>Des droits par dossier</b> : la comptabilité ou les dossiers du personnel ne sont visibles que par les personnes concernées.</li>
+  <li><b>Un compte par personne</b>, jamais un compte partagé par toute l'équipe.</li>
+  <li><b>Une règle de nommage</b> pour les fichiers, avec la date : on retrouve tout plus vite.</li>
+</ol>
+
+<h2>Et la clé USB ?</h2>
+<p>La clé USB reste pratique pour un transfert ponctuel, mais elle ne doit pas servir de lieu de stockage ni de sauvegarde. Elle se perd, s'abîme et peut transmettre des virus d'un poste à l'autre. Si vous devez l'utiliser pour des documents sensibles, préférez une clé chiffrée.</p>
+
+<h2>Ne pas oublier la sauvegarde</h2>
+<p>Un partage de fichiers n'est pas une sauvegarde : si un fichier est supprimé ou chiffré par un virus, il l'est pour tout le monde. Il faut une copie séparée, idéalement hors du local. Voir notre article sur la <a href="/conseils/sauvegardes-3-2-1">règle de sauvegarde 3-2-1</a>.</p>
+
+<h2>Profiter d'un changement de poste</h2>
+<p>Le remplacement d'un ordinateur est le bon moment pour centraliser les fichiers : plutôt que de tout recopier sur le nouveau poste, on les range dans le dossier partagé. Voir notre article sur l'<a href="/conseils/nouveau-poste-travail">installation d'un nouveau poste de travail</a>.</p>
+
+<h2>Organiser vos fichiers avec nous</h2>
+<p>Nous vous aidons à choisir la solution adaptée à votre activité, nous installons le partage de fichiers, configurons les droits de chacun et mettons en place la sauvegarde, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
+"""),
 ]
