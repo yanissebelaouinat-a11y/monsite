@@ -3770,4 +3770,68 @@ ARTICLES = [
 <h2>Organiser vos fichiers avec nous</h2>
 <p>Nous vous aidons à choisir la solution adaptée à votre activité, nous installons le partage de fichiers, configurons les droits de chacun et mettons en place la sauvegarde, partout dans le Sud. <a href="https://belaconnect.fr/informatique">Voir notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=info">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-magasin-velos",
+        title="Magasin et location de vélos : protéger un stock qui roule",
+        short="Vélos et location",
+        seo="Sécurité d'un magasin ou d'une location de vélos : caméras et alarme",
+        desc="Vélos, vélos électriques, batteries, atelier, sortie de location : comment protéger un magasin de cycles ou une location de vélos avec des caméras et une alarme adaptées.",
+        summary="Un vélo électrique se vole en quelques secondes et repart tout seul. Les points à surveiller dans un magasin, un atelier ou une location de vélos.",
+        date="2026-12-17",
+        related=["securite-garage-atelier", "videosurveillance-parking"],
+        body="""
+<p>Un magasin de cycles, un atelier de réparation ou une location de vélos et de trottinettes a une particularité : le stock a de la valeur et <b>il peut repartir tout seul</b>. Un vélo électrique sorti « pour un essai » ou pris dans un râtelier extérieur disparaît en quelques secondes. Dans le Sud, où la location de vélos est très active, ces commerces gagnent à être bien équipés.</p>
+
+<h2>Les risques propres à ce type de commerce</h2>
+<ul>
+  <li><b>Le vol pendant un essai</b> : un client part essayer un vélo et ne revient pas.</li>
+  <li><b>Le vol sur l'exposition extérieure</b> : les vélos sortis devant la boutique pendant la journée.</li>
+  <li><b>Le vol de batteries et d'accessoires</b> : petits, chers et faciles à emporter.</li>
+  <li><b>L'intrusion de nuit</b>, souvent par l'atelier ou une porte de service.</li>
+  <li><b>Les litiges de location</b> : un vélo rendu abîmé, une pièce manquante, un retour contesté.</li>
+  <li><b>Les vélos confiés en réparation</b> : ils appartiennent aux clients.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée de la boutique</b> : une caméra qui cadre les visages au passage de la porte.</li>
+  <li><b>Le comptoir de location</b> : c'est là que se font la remise des vélos, la vérification des pièces d'identité et le retour. Une image claire du vélo au départ et au retour aide en cas de litige.</li>
+  <li><b>L'exposition extérieure</b> : une caméra qui couvre les vélos sortis en journée, cadrée sur votre devanture sans filmer la rue au-delà du nécessaire.</li>
+  <li><b>L'atelier</b> : pour garder une trace des vélos déposés et repris.</li>
+  <li><b>La réserve et le local de stockage</b> : là où dorment les vélos et les batteries.</li>
+</ol>
+<p>Pour bien cadrer une caméra de façade, voir notre article sur les <a href="/conseils/cameras-voie-publique">caméras extérieures sans filmer la rue</a>.</p>
+
+<h2>Les essais et la location</h2>
+<p>La technique ne remplace pas de bonnes règles :</p>
+<ul>
+  <li><b>Pas d'essai sans pièce d'identité</b> ou caution laissée au comptoir.</li>
+  <li><b>Un état des lieux</b> au départ et au retour, avec quelques photos du vélo.</li>
+  <li><b>Un antivol fourni</b> avec chaque location, et une consigne claire pour l'utiliser.</li>
+  <li><b>Un traceur discret</b> sur les vélos de location les plus chers, si vous le jugez utile.</li>
+</ul>
+
+<h2>La nuit : rentrer, verrouiller, protéger</h2>
+<p>Le soir, tous les vélos exposés doivent être rentrés. À l'intérieur, une chaîne ou un câble qui relie les vélos de valeur entre eux ralentit fortement un voleur. Rangez les batteries amovibles dans une armoire fermée.</p>
+<p>Une alarme adaptée comprend :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte d'entrée, la porte de l'atelier et le rideau métallique.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la boutique, l'atelier et la réserve.</li>
+  <li><b>Une sirène intérieure</b> et une <b>alerte sur votre téléphone</b>.</li>
+</ul>
+<p>Voir notre article sur l'<a href="/conseils/alarme-commerce">alarme pour commerce</a>.</p>
+
+<h2>Les batteries : attention aussi au risque technique</h2>
+<p>Un local qui stocke et recharge de nombreuses batteries mérite une attention particulière. Rechargez-les sur un emplacement dédié, loin des matières inflammables, et jamais sans surveillance la nuit si possible. Un détecteur de fumée dans la zone de charge est un minimum. Voir notre article sur les <a href="/conseils/detecteurs-techniques">détecteurs techniques</a>.</p>
+
+<h2>Le local de stockage déporté</h2>
+<p>Beaucoup de loueurs stockent une partie de leur flotte dans un garage ou un local séparé de la boutique. Ce local, souvent peu fréquenté, est une cible facile. Il mérite au minimum une alarme avec alerte sur téléphone, et si possible une caméra consultable à distance. Voir notre article sur la gestion de <a href="/conseils/plusieurs-sites">plusieurs sites</a>.</p>
+
+<h2>Informer les clients et les salariés</h2>
+<p>Un panneau à l'entrée et près de l'exposition extérieure informe les clients qu'ils sont filmés. Les salariés doivent être informés de la présence des caméras.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre magasin ou votre location</h2>
+<p>Nous étudions avec vous la boutique, l'atelier et les locaux de stockage, puis nous installons les caméras et l'alarme adaptées à votre activité, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
