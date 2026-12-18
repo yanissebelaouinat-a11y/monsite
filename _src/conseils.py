@@ -3834,4 +3834,74 @@ ARTICLES = [
 <h2>Protéger votre magasin ou votre location</h2>
 <p>Nous étudions avec vous la boutique, l'atelier et les locaux de stockage, puis nous installons les caméras et l'alarme adaptées à votre activité, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-bar",
+        title="Sécurité d'un bar : fermetures tardives, caisse, stock et terrasse",
+        short="Bar",
+        seo="Sécurité d'un bar : caméras, alarme et bouton d'alerte",
+        desc="Fermeture tard le soir, caisse, réserve de boissons, terrasse, clients agités : comment protéger un bar, son équipe et son stock avec un équipement adapté.",
+        summary="Un bar ferme tard, manipule des espèces et accueille parfois des clients agités. Les points à surveiller et l'équipement qui aide vraiment l'équipe.",
+        date="2026-12-18",
+        related=["bouton-alerte-agression", "fermeture-du-soir"],
+        body="""
+<p>Un bar a des contraintes que peu d'autres commerces connaissent : une fermeture tard dans la nuit, des espèces en caisse, une réserve de boissons qui a de la valeur, une terrasse à rentrer, et parfois des clients agités en fin de soirée. La sécurité d'un bar doit donc protéger à la fois <b>l'équipe</b>, <b>la caisse</b> et <b>le stock</b>.</p>
+
+<h2>Les points sensibles</h2>
+<ul>
+  <li><b>La caisse et le comptoir</b>, surtout au moment de la fermeture.</li>
+  <li><b>La réserve et la cave</b> : bouteilles, fûts, stock de boissons.</li>
+  <li><b>Les tensions en salle</b> : altercations, refus de service, client qui ne veut pas partir.</li>
+  <li><b>La terrasse</b> : mobilier, chauffages, et clients à surveiller depuis l'intérieur.</li>
+  <li><b>La fermeture</b> : le personnel seul, tard, avec la recette.</li>
+  <li><b>La nuit</b> : intrusion dans un établissement fermé.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages au passage de la porte. En cas d'incident, c'est l'image la plus utile.</li>
+  <li><b>Le comptoir et la caisse</b> : en plongée, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>La salle</b> : une ou deux vues larges, pour comprendre après coup le déroulement d'un incident.</li>
+  <li><b>La terrasse</b>, cadrée sur votre espace sans filmer la rue au-delà du nécessaire.</li>
+  <li><b>La réserve et l'accès de livraison</b> : pour garder une trace des entrées et sorties de marchandise.</li>
+</ol>
+<p>Les toilettes ne doivent jamais être filmées. Une caméra de salle ne doit pas non plus servir à surveiller en permanence le personnel derrière le bar : elle doit avoir pour but la sécurité des biens et des personnes.</p>
+<p>Choisissez des caméras qui gardent une bonne image dans une salle peu éclairée. Voir notre article sur la <a href="/conseils/vision-de-nuit">vision de nuit</a>.</p>
+
+<h2>Protéger l'équipe</h2>
+<p>En fin de soirée, le personnel est parfois seul face à une situation tendue. Quelques équipements et réflexes aident beaucoup :</p>
+<ul>
+  <li><b>Un bouton d'alerte discret</b> derrière le comptoir, qui prévient le gérant ou une personne de confiance sur son téléphone. Voir notre article sur le <a href="/conseils/bouton-alerte-agression">bouton d'alerte agression</a>.</li>
+  <li><b>Un écran de contrôle visible</b> depuis l'entrée, qui montre que l'établissement est filmé : l'effet dissuasif est réel.</li>
+  <li><b>Une consigne claire</b> : en cas de tension, ne pas s'interposer seul et appeler les secours.</li>
+</ul>
+
+<h2>La fermeture : le moment à risque</h2>
+<ol>
+  <li><b>Rentrez la terrasse</b> avant de compter la caisse.</li>
+  <li><b>Fermez la porte d'entrée</b> avant de faire la caisse, et faites-la hors de vue de la rue.</li>
+  <li><b>Laissez peu d'espèces</b> dans l'établissement la nuit.</li>
+  <li><b>Activez l'alarme</b> en partant, et vérifiez la notification sur votre téléphone.</li>
+  <li><b>Partez à deux</b> quand c'est possible.</li>
+</ol>
+<p>Voir notre article sur la <a href="/conseils/fermeture-du-soir">fermeture du soir</a>.</p>
+
+<h2>La nuit : une alarme adaptée</h2>
+<p>Une fois le bar fermé, une alarme protège le stock et le matériel :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte d'entrée, la porte de service et la réserve.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la salle et la réserve.</li>
+  <li><b>Une sirène intérieure</b> et une <b>alerte sur votre téléphone</b>, avec la possibilité de vérifier sur les caméras ce qui se passe.</li>
+</ul>
+<p>Voir notre article sur l'<a href="/conseils/alarme-commerce">alarme pour commerce</a>.</p>
+
+<h2>Le réseau et le Wi-Fi</h2>
+<p>Le Wi-Fi des clients doit être séparé du réseau qui relie la caisse et les caméras. Voir notre article sur le <a href="/conseils/wifi-clients-separe">Wi-Fi client séparé</a>.</p>
+
+<h2>Informer les clients et le personnel</h2>
+<p>Un panneau à l'entrée informe les clients qu'ils sont filmés. Les salariés doivent être informés de la présence des caméras, de leur but et des personnes qui peuvent consulter les images.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Sécuriser votre bar</h2>
+<p>Nous étudions avec vous la salle, le comptoir, la terrasse et la réserve, puis nous installons les caméras, l'alarme et le bouton d'alerte adaptés à votre établissement, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
