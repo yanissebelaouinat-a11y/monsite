@@ -3904,4 +3904,70 @@ ARTICLES = [
 <h2>Sécuriser votre bar</h2>
 <p>Nous étudions avec vous la salle, le comptoir, la terrasse et la réserve, puis nous installons les caméras, l'alarme et le bouton d'alerte adaptés à votre établissement, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-agence-immobiliere",
+        title="Agence immobilière : protéger les clés, les dossiers clients et l'accueil",
+        short="Agence immobilière",
+        seo="Sécurité d'une agence immobilière : clés, dossiers, caméras et alarme",
+        desc="Clés des biens, dossiers de locataires, vitrine d'annonces, accueil du public : comment sécuriser une agence immobilière avec des équipements adaptés et de bons réflexes.",
+        summary="Une agence immobilière garde les clés de nombreux logements et des dossiers très personnels. Les points à protéger et les équipements qui aident au quotidien.",
+        date="2026-12-19",
+        related=["securiser-bureau-cabinet", "controle-acces-badge"],
+        body="""
+<p>Une agence immobilière ressemble à un bureau ordinaire, mais elle garde quelque chose de très particulier : <b>les clés de nombreux logements</b>, souvent accompagnées d'une adresse. Elle détient aussi des dossiers très personnels sur les locataires et les acheteurs : pièces d'identité, bulletins de salaire, avis d'imposition. Une perte ou un vol peut avoir des conséquences sérieuses pour les clients comme pour l'agence.</p>
+
+<h2>Les points sensibles d'une agence</h2>
+<ul>
+  <li><b>Le tableau ou l'armoire à clés</b> : la cible la plus précieuse.</li>
+  <li><b>Les dossiers papier</b> des locataires, propriétaires et acheteurs.</li>
+  <li><b>Les ordinateurs et le logiciel de gestion</b>, qui contiennent les mêmes informations sous forme numérique.</li>
+  <li><b>L'accueil</b>, ouvert au public, parfois tenu par une seule personne.</li>
+  <li><b>La vitrine</b> d'annonces, éclairée le soir.</li>
+  <li><b>La nuit et le week-end</b>, quand l'agence est fermée.</li>
+</ul>
+
+<h2>Les clés : la priorité</h2>
+<p>Les clés doivent être rangées dans une <b>armoire à clés fermée</b>, placée dans une pièce qui n'est pas visible depuis l'accueil. Quelques règles simples :</p>
+<ul>
+  <li><b>Pas d'adresse sur les étiquettes</b> : un code ou un numéro, dont la correspondance est dans le logiciel.</li>
+  <li><b>Un registre des sorties</b> : qui a pris quelle clé, quand, et quand elle a été rendue.</li>
+  <li><b>Un accès limité</b> à l'armoire : seulement les collaborateurs qui en ont besoin.</li>
+  <li><b>Une caméra</b> qui couvre l'armoire à clés, pour garder une trace de chaque accès.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages des personnes qui entrent.</li>
+  <li><b>L'accueil</b> : une vue qui couvre la zone ouverte au public.</li>
+  <li><b>L'armoire à clés et le local d'archives</b>.</li>
+  <li><b>La vitrine</b>, de l'intérieur, pour la nuit.</li>
+</ol>
+<p>Les bureaux des collaborateurs ne doivent pas être filmés en permanence. Voir notre article sur ce qu'il est possible de <a href="/conseils/filmer-ses-salaries">filmer ou non au travail</a>.</p>
+
+<h2>Contrôler l'accès aux bureaux</h2>
+<p>Un contrôle d'accès par badge permet de séparer l'accueil, ouvert au public, des bureaux et du local d'archives. Chaque collaborateur a son badge, désactivé le jour de son départ, et l'historique des passages est conservé. Voir notre article sur le <a href="/conseils/controle-acces-badge">contrôle d'accès par badge</a>.</p>
+
+<h2>Les dossiers et les données</h2>
+<p>Les dossiers des clients contiennent des données personnelles qui doivent être protégées :</p>
+<ul>
+  <li><b>Les dossiers papier</b> dans des armoires fermées à clé, jamais sur un bureau visible depuis l'accueil.</li>
+  <li><b>Les ordinateurs</b> verrouillés dès qu'on s'en éloigne, avec un compte par personne.</li>
+  <li><b>Les documents numérisés</b> rangés dans un dossier partagé avec des droits limités, et sauvegardés.</li>
+  <li><b>Les dossiers anciens</b> détruits de façon sûre quand ils ne doivent plus être conservés.</li>
+</ul>
+<p>Voir nos articles sur le <a href="/conseils/partage-fichiers-bureau">partage de fichiers</a> et la <a href="/conseils/sauvegardes-3-2-1">règle de sauvegarde 3-2-1</a>.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles sur les données personnelles et la vidéosurveillance, consultez cnil.fr et service-public.fr.</p>
+
+<h2>L'accueil : rassurer et protéger</h2>
+<p>Un collaborateur seul à l'accueil peut faire face à un visiteur insistant ou agressif. Un bouton d'alerte discret, qui prévient un collègue ou le responsable sur son téléphone, est une réponse simple. Voir notre article sur le <a href="/conseils/bouton-alerte-agression">bouton d'alerte agression</a>.</p>
+
+<h2>Les visites et les clés confiées</h2>
+<p>Les clés sortent aussi de l'agence pour les visites, les états des lieux ou les artisans. Notez chaque remise dans le registre, ne laissez jamais un trousseau dans une voiture ou une boîte aux lettres, et récupérez les clés confiées à un prestataire dès la fin de son intervention. En cas de perte, prévenez rapidement le propriétaire pour qu'il puisse faire changer la serrure si besoin.</p>
+
+<h2>La nuit et le week-end</h2>
+<p>Une alarme avec des détecteurs d'ouverture sur la porte et l'accès arrière, des détecteurs de mouvement dans l'accueil et le local à clés, et une alerte sur le téléphone du responsable protège l'agence quand elle est fermée.</p>
+
+<h2>Sécuriser votre agence</h2>
+<p>Nous étudions avec vous l'organisation de l'agence, puis nous installons les caméras, le contrôle d'accès, l'alarme et le réseau adaptés, partout dans le Sud. <a href="https://belaconnect.fr/bureaux">Voir notre page dédiée aux bureaux</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
