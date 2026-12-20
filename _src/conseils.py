@@ -3970,4 +3970,69 @@ ARTICLES = [
 <h2>Sécuriser votre agence</h2>
 <p>Nous étudions avec vous l'organisation de l'agence, puis nous installons les caméras, le contrôle d'accès, l'alarme et le réseau adaptés, partout dans le Sud. <a href="https://belaconnect.fr/bureaux">Voir notre page dédiée aux bureaux</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-laverie",
+        title="Laverie en libre-service : surveiller un commerce ouvert sans personnel",
+        short="Laverie libre-service",
+        seo="Sécurité d'une laverie automatique : caméras, alarme et surveillance à distance",
+        desc="Monnayeur, machines, dégradations, ouverture sans personnel : comment sécuriser une laverie en libre-service ou un commerce automatique avec des caméras et une surveillance à distance.",
+        summary="Une laverie automatique reste ouverte sans personne sur place. Les points à protéger et comment garder un œil sur le commerce depuis votre téléphone.",
+        date="2026-12-20",
+        related=["cameras-a-distance", "proteger-la-caisse"],
+        body="""
+<p>Une laverie en libre-service, une station de lavage ou un point de vente automatique a un fonctionnement à part : le commerce est ouvert de longues heures, souvent <b>sans personne sur place</b>. Le gérant passe pour l'entretien et la collecte, puis repart. Entre deux passages, les caméras et l'alarme sont ses yeux sur le commerce.</p>
+
+<h2>Les risques propres à un commerce sans personnel</h2>
+<ul>
+  <li><b>Le vol ou la dégradation de la centrale de paiement</b> et des monnayeurs.</li>
+  <li><b>Le vandalisme</b> sur les machines, les sièges ou la vitrine.</li>
+  <li><b>Les litiges</b> : un client qui dit avoir payé sans que la machine démarre, ou du linge oublié qui disparaît.</li>
+  <li><b>Les occupations</b> du local en dehors de son usage.</li>
+  <li><b>Les pannes ou fuites d'eau</b> non signalées pendant des heures.</li>
+  <li><b>L'intrusion la nuit</b>, si le local ferme à heure fixe.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages au passage de la porte.</li>
+  <li><b>La centrale de paiement</b> : une vue rapprochée sur la borne et le monnayeur, sans filmer le clavier où l'on saisit un code de carte.</li>
+  <li><b>Une vue d'ensemble</b> de la salle, qui couvre les machines et l'espace d'attente.</li>
+  <li><b>L'arrière-boutique ou le local technique</b> si vous y stockez de la lessive, de la monnaie ou du matériel.</li>
+</ol>
+<p>Des images nettes de la borne et de la salle permettent aussi de répondre aux réclamations : vous voyez si le client a bien payé et quelle machine il a utilisée.</p>
+
+<h2>Surveiller à distance</h2>
+<p>Pour un commerce sans personnel, l'accès aux caméras depuis votre téléphone est essentiel. Il permet de :</p>
+<ul>
+  <li><b>Jeter un œil en direct</b> à tout moment.</li>
+  <li><b>Recevoir une alerte</b> quand une personne entre après l'heure de fermeture.</li>
+  <li><b>Retrouver rapidement une séquence</b> pour répondre à un client ou porter plainte.</li>
+</ul>
+<p>Cet accès doit être bien sécurisé. Voir notre article sur l'<a href="/conseils/cameras-a-distance">accès à distance en sécurité</a>, et sur la <a href="/conseils/detection-intelligente">détection intelligente</a> qui limite les fausses alertes.</p>
+
+<h2>Protéger la centrale de paiement</h2>
+<ul>
+  <li><b>Fixez solidement la borne</b> au mur et au sol.</li>
+  <li><b>Videz les monnayeurs régulièrement</b>, à des heures qui varient.</li>
+  <li><b>Favorisez le paiement par carte</b> ou sans contact pour limiter les espèces sur place.</li>
+  <li><b>Faites la collecte</b> à un moment où le local est calme, et pas toujours seul.</li>
+</ul>
+<p>Voir aussi notre article sur la <a href="/conseils/proteger-la-caisse">protection de la caisse</a>.</p>
+
+<h2>La nuit et la fermeture</h2>
+<p>Si la laverie ferme la nuit, une serrure ou une porte à ouverture programmée et une alarme protègent le local : détecteurs d'ouverture sur les portes, détecteurs de mouvement dans la salle et le local technique, sirène et alerte sur votre téléphone. Si elle reste ouverte en continu, misez sur un bon éclairage, des caméras bien visibles et des alertes à certaines heures.</p>
+
+<h2>Fuites et pannes</h2>
+<p>Une machine qui fuit ou une arrivée d'eau qui lâche peut inonder le local avant votre prochain passage. Un détecteur de fuite d'eau au sol, relié à une alerte sur votre téléphone, permet d'intervenir rapidement. Voir notre article sur les <a href="/conseils/detecteurs-techniques">détecteurs techniques</a>.</p>
+
+<h2>La connexion internet</h2>
+<p>Toute la surveillance à distance dépend de la connexion du local. Une coupure, et vous ne voyez plus rien. Pensez à un onduleur pour l'enregistreur et la box, et à une connexion de secours si besoin. Voir notre article sur les <a href="/conseils/coupure-courant-internet">coupures de courant et d'internet</a>.</p>
+
+<h2>Informer les clients</h2>
+<p>Un panneau à l'entrée informe les clients que le local est sous vidéosurveillance. Il a aussi un effet dissuasif sur les dégradations.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Surveiller votre commerce automatique</h2>
+<p>Nous installons les caméras, l'alarme et les détecteurs adaptés à votre laverie ou à votre commerce sans personnel, et nous configurons l'accès sécurisé depuis votre téléphone, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
