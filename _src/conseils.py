@@ -4035,4 +4035,60 @@ ARTICLES = [
 <h2>Surveiller votre commerce automatique</h2>
 <p>Nous installons les caméras, l'alarme et les détecteurs adaptés à votre laverie ou à votre commerce sans personnel, et nous configurons l'accès sécurisé depuis votre téléphone, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="disque-dur-enregistreur",
+        title="Le disque dur de l'enregistreur : combien de jours d'images, et quand le changer ?",
+        short="Disque de l'enregistreur",
+        seo="Disque dur d'enregistreur vidéo : capacité, durée d'enregistrement et remplacement",
+        desc="Capacité, nombre de caméras, résolution, enregistrement continu ou sur détection : comment dimensionner le disque dur d'un enregistreur de vidéosurveillance et repérer qu'il faut le changer.",
+        summary="Le disque dur est la pièce qui garde vos images, et souvent la première à s'user. Comment savoir combien de jours il conserve, et les signes qu'il faut le remplacer.",
+        date="2026-12-21",
+        related=["duree-conservation-images", "entretien-videosurveillance-alarme"],
+        body="""
+<p>Dans une installation de vidéosurveillance, on parle beaucoup des caméras et peu du disque dur. Pourtant, c'est lui qui garde les images. S'il est trop petit, vous n'aurez que quelques jours d'historique. S'il tombe en panne sans que personne ne s'en aperçoive, vous découvrirez le jour d'un incident qu'il n'y a plus rien d'enregistré. Voici ce qu'il faut savoir pour bien le choisir et le surveiller.</p>
+
+<h2>Ce qui remplit le disque</h2>
+<p>La durée d'enregistrement dépend de plusieurs facteurs :</p>
+<ul>
+  <li><b>Le nombre de caméras</b> : chaque caméra ajoute son flux.</li>
+  <li><b>La résolution</b> : une image plus fine prend plus de place. Voir notre article sur la <a href="/conseils/resolution-camera">résolution des caméras</a>.</li>
+  <li><b>Le nombre d'images par seconde</b> : pour un commerce, il n'est pas nécessaire d'enregistrer autant d'images qu'une vidéo de cinéma.</li>
+  <li><b>La compression</b> : les formats de compression récents réduisent nettement la taille des fichiers à qualité égale.</li>
+  <li><b>Le mode d'enregistrement</b> : en continu, ou seulement quand il se passe quelque chose.</li>
+  <li><b>L'activité filmée</b> : une scène très animée, ou filmée de nuit avec du bruit dans l'image, prend plus de place qu'un couloir vide.</li>
+</ul>
+
+<h2>Enregistrement continu ou sur détection</h2>
+<p><b>En continu</b>, l'enregistreur garde tout, ce qui est rassurant mais remplit vite le disque. <b>Sur détection</b>, il n'enregistre que lorsqu'il y a du mouvement ou une personne dans l'image : la durée de conservation augmente beaucoup. Une solution courante consiste à combiner les deux : enregistrement continu en qualité réduite, et pleine qualité sur détection. Voir notre article sur la <a href="/conseils/detection-intelligente">détection intelligente</a>.</p>
+
+<h2>Combien de jours garder ?</h2>
+<p>Le disque doit permettre de conserver les images assez longtemps pour s'apercevoir d'un incident et les exporter, par exemple après un week-end prolongé ou une semaine de congés. Mais il ne s'agit pas de tout garder indéfiniment : la durée de conservation est encadrée, et l'enregistreur doit effacer automatiquement les images les plus anciennes. Voir notre article sur la <a href="/conseils/duree-conservation-images">durée de conservation des images</a>.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles de conservation des images, consultez cnil.fr et service-public.fr.</p>
+
+<h2>Un disque fait pour la vidéosurveillance</h2>
+<p>Un enregistreur écrit sur son disque jour et nuit, sans arrêt. Les disques prévus pour la vidéosurveillance sont conçus pour ce rythme, alors qu'un disque d'ordinateur ordinaire s'use beaucoup plus vite dans cet usage. Pour une installation avec beaucoup de caméras, certains enregistreurs acceptent plusieurs disques, ce qui augmente la capacité ou permet de doubler les images en cas de panne d'un disque.</p>
+
+<h2>Les signes d'un disque en fin de vie</h2>
+<ul>
+  <li><b>Un message d'erreur</b> ou une alerte disque sur l'écran ou l'application.</li>
+  <li><b>Des trous dans les enregistrements</b> : des heures ou des journées manquantes.</li>
+  <li><b>Un historique plus court que prévu</b>.</li>
+  <li><b>Un enregistreur qui redémarre seul</b> ou devient très lent pour relire les images.</li>
+  <li><b>Des bruits inhabituels</b> venant de l'enregistreur.</li>
+</ul>
+<p>Un disque dur s'use avec le temps. Après plusieurs années de fonctionnement continu, il est prudent d'envisager son remplacement avant la panne plutôt qu'après.</p>
+
+<h2>Vérifier régulièrement</h2>
+<ol>
+  <li><b>Relisez une séquence ancienne</b> de temps en temps : vous vérifiez à la fois que l'enregistrement fonctionne et combien de jours sont conservés.</li>
+  <li><b>Activez les alertes</b> de l'enregistreur en cas d'erreur disque, pour être prévenu sur votre téléphone.</li>
+  <li><b>Contrôlez l'état du disque</b> lors de l'entretien de l'installation. Voir notre article sur l'<a href="/conseils/entretien-videosurveillance-alarme">entretien de la vidéosurveillance et de l'alarme</a>.</li>
+</ol>
+
+<h2>Protéger l'enregistreur</h2>
+<p>Un enregistreur volé, c'est un disque et toutes les images qui partent avec. Placez-le dans un endroit discret ou une armoire fermée, et branchez-le sur un onduleur pour éviter les coupures brutales, qui abîment aussi les disques. Voir notre article sur les <a href="/conseils/coupure-courant-internet">coupures de courant et d'internet</a>.</p>
+
+<h2>Un enregistreur bien dimensionné</h2>
+<p>Nous choisissons le disque adapté à votre nombre de caméras et à la durée de conservation souhaitée, nous réglons les modes d'enregistrement et les alertes, et nous remplaçons les disques usés, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir notre offre de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=maintenance">nous contacter</a>.</p>
+"""),
 ]
