@@ -4091,4 +4091,67 @@ ARTICLES = [
 <h2>Un enregistreur bien dimensionné</h2>
 <p>Nous choisissons le disque adapté à votre nombre de caméras et à la durée de conservation souhaitée, nous réglons les modes d'enregistrement et les alertes, et nous remplaçons les disques usés, partout dans le Sud. <a href="https://belaconnect.fr/maintenance">Voir notre offre de maintenance</a> ou <a href="https://belaconnect.fr/contact?besoin=maintenance">nous contacter</a>.</p>
 """),
+    dict(
+        slug="securite-boucherie",
+        title="Boucherie, charcuterie, traiteur : protéger la boutique et la chambre froide",
+        short="Boucherie",
+        seo="Sécurité d'une boucherie ou d'un traiteur : caméras, alarme et chambre froide",
+        desc="Caisse, laboratoire, chambre froide, livraisons très matinales : comment sécuriser une boucherie, une charcuterie ou un traiteur avec des caméras, une alarme et une alerte de température.",
+        summary="Dans une boucherie, le risque n'est pas seulement le vol : une chambre froide en panne la nuit peut coûter tout le stock. Les points à surveiller et l'équipement adapté.",
+        date="2026-12-22",
+        related=["securite-boulangerie", "detecteurs-techniques"],
+        body="""
+<p>Une boucherie, une charcuterie ou un traiteur a des contraintes bien à lui : un laboratoire où l'on travaille tôt, des livraisons parfois avant l'aube, une caisse bien remplie en fin de semaine et surtout <b>une chambre froide</b> dont dépend tout le stock. La sécurité de ces commerces concerne donc autant le vol que la panne technique.</p>
+
+<h2>Les points sensibles</h2>
+<ul>
+  <li><b>La chambre froide et les vitrines réfrigérées</b> : une panne la nuit ou le week-end peut faire perdre tout le stock.</li>
+  <li><b>La caisse</b>, surtout les jours d'affluence.</li>
+  <li><b>Les livraisons matinales</b>, réceptionnées quand la rue est encore vide.</li>
+  <li><b>Le laboratoire et la porte de service</b>, souvent ouverts pendant le travail.</li>
+  <li><b>La nuit</b> : intrusion dans la boutique fermée.</li>
+</ul>
+
+<h2>La chambre froide : surveiller la température</h2>
+<p>C'est souvent le risque le plus coûteux, et le moins visible. Un compresseur qui s'arrête un samedi soir, et c'est le lundi matin qu'on découvre le problème. Un <b>détecteur de température</b> placé dans la chambre froide, relié à une alerte sur votre téléphone, vous prévient dès que la température dépasse le seuil que vous avez fixé. Vous pouvez alors intervenir rapidement ou appeler votre frigoriste.</p>
+<p>Le même principe s'applique aux vitrines réfrigérées et aux congélateurs. Un détecteur de fuite d'eau au sol, près des groupes froids, complète utilement l'installation. Voir notre article sur les <a href="/conseils/detecteurs-techniques">détecteurs techniques</a>.</p>
+<p>Ces alertes ne remplacent pas vos relevés de température habituels : elles vous préviennent en dehors des heures d'ouverture.</p>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée de la boutique</b> : une caméra qui cadre les visages au passage de la porte.</li>
+  <li><b>Le comptoir et la caisse</b> : en plongée, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>La porte de service et la zone de livraison</b> : pour garder une trace des marchandises reçues et des allées et venues.</li>
+  <li><b>L'accès à la chambre froide</b>, depuis le couloir.</li>
+</ol>
+<p>Les caméras ne doivent pas filmer en permanence les postes de travail du laboratoire ni les vestiaires. Voir notre article sur ce qu'il est possible de <a href="/conseils/filmer-ses-salaries">filmer ou non au travail</a>. Dans le laboratoire, privilégiez aussi un matériel adapté à l'humidité et aux nettoyages fréquents.</p>
+
+<h2>Les livraisons matinales</h2>
+<p>Quand un fournisseur livre très tôt, la porte de service reste parfois ouverte alors que vous êtes seul au laboratoire. Quelques réflexes :</p>
+<ul>
+  <li><b>Refermez la porte</b> dès la livraison rentrée.</li>
+  <li><b>Vérifiez la livraison</b> avant de signer, et notez les écarts.</li>
+  <li><b>Une caméra sur l'accès de livraison</b> permet de vérifier après coup ce qui a été déposé.</li>
+  <li><b>Un éclairage extérieur</b> à détection devant la porte de service.</li>
+</ul>
+
+<h2>La caisse</h2>
+<p>Les jours de forte affluence, la caisse se remplit vite. Videz-la régulièrement dans un coffre placé hors de vue, ne comptez pas la recette devant les clients, et favorisez le paiement par carte. Voir notre article sur la <a href="/conseils/proteger-la-caisse">protection de la caisse</a>.</p>
+
+<h2>La nuit : une alarme adaptée</h2>
+<p>Une alarme protège la boutique quand elle est fermée :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte d'entrée, la porte de service et le rideau métallique.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la boutique et le laboratoire.</li>
+  <li><b>Une sirène</b> et une <b>alerte sur votre téléphone</b>.</li>
+</ul>
+<p>Une même application peut regrouper les alertes de l'alarme et celles de température : vous savez immédiatement s'il s'agit d'une intrusion ou d'une panne.</p>
+
+<h2>Informer les clients et les salariés</h2>
+<p>Un panneau à l'entrée informe les clients qu'ils sont filmés, et vos salariés doivent être informés de la présence des caméras.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre boutique et votre stock</h2>
+<p>Nous installons les caméras, l'alarme et les détecteurs de température adaptés à votre boucherie, votre charcuterie ou votre activité de traiteur, avec des alertes sur votre téléphone, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a>, <a href="https://belaconnect.fr/videosurveillance">notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
