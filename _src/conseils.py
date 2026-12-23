@@ -4154,4 +4154,73 @@ ARTICLES = [
 <h2>Protéger votre boutique et votre stock</h2>
 <p>Nous installons les caméras, l'alarme et les détecteurs de température adaptés à votre boucherie, votre charcuterie ou votre activité de traiteur, avec des alertes sur votre téléphone, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a>, <a href="https://belaconnect.fr/videosurveillance">notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-galerie-marchande",
+        title="Boutique en galerie marchande : ce que la sécurité du centre ne couvre pas",
+        short="Galerie marchande",
+        seo="Sécurité d'une boutique en centre commercial : caméras et alarme",
+        desc="Agents, caméras communes, rideau de la galerie : ce que la sécurité d'un centre commercial couvre, et ce qui reste à votre charge pour protéger votre boutique.",
+        summary="Un centre commercial a ses agents et ses caméras, mais ils surveillent les allées, pas l'intérieur de votre boutique. Ce qui reste à prévoir de votre côté.",
+        date="2026-12-23",
+        related=["vol-a-l-etalage", "fermeture-du-soir"],
+        body="""
+<p>Ouvrir une boutique dans une galerie marchande ou un centre commercial donne un sentiment de sécurité : il y a des agents, des caméras dans les allées, un rideau général à la fermeture. C'est vrai en partie. Mais la sécurité du centre protège surtout <b>les parties communes</b>. L'intérieur de votre boutique, votre caisse et votre réserve restent sous votre responsabilité.</p>
+
+<h2>Ce que le centre couvre en général</h2>
+<ul>
+  <li><b>Les allées et les accès</b> : caméras communes et rondes des agents.</li>
+  <li><b>La fermeture générale</b> du bâtiment en dehors des horaires d'ouverture.</li>
+  <li><b>L'intervention</b> en cas d'incident signalé dans les parties communes.</li>
+</ul>
+<p>Les caméras du centre ne voient pas l'intérieur de votre boutique, et leurs images ne vous sont pas directement accessibles. En cas de vol chez vous, elles ne montrent au mieux que la personne qui passe devant votre vitrine.</p>
+
+<h2>Ce qui reste à votre charge</h2>
+<ul>
+  <li><b>Le vol à l'étalage</b> dans votre boutique.</li>
+  <li><b>La caisse</b> et les échanges au comptoir.</li>
+  <li><b>La réserve</b>, souvent accessible par un couloir de service commun à plusieurs boutiques.</li>
+  <li><b>La nuit</b> : même dans un centre fermé, une intrusion reste possible, notamment par les couloirs techniques.</li>
+</ul>
+
+<h2>Lire le règlement du centre</h2>
+<p>Avant d'installer quoi que ce soit, consultez le règlement intérieur du centre et votre bail. Ils précisent souvent :</p>
+<ul>
+  <li>les travaux autorisés et la procédure de demande ;</li>
+  <li>les horaires d'intervention des entreprises, souvent en dehors des heures d'ouverture ;</li>
+  <li>les règles sur les sirènes, pour ne pas déclencher l'évacuation de toute la galerie ;</li>
+  <li>le passage des câbles et l'accès aux locaux techniques.</li>
+</ul>
+<p>Prévenez aussi la sécurité du centre de votre installation : elle saura à quoi correspond une alarme qui se déclenche chez vous.</p>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée de la boutique</b>, cadrée depuis l'intérieur sur les personnes qui entrent, sans filmer l'allée de la galerie au-delà du nécessaire.</li>
+  <li><b>Les rayons</b> et les angles morts, non visibles depuis la caisse.</li>
+  <li><b>La caisse</b>, en plongée, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>La réserve et la porte de service</b>, surtout si elle donne sur un couloir commun.</li>
+</ol>
+<p>Voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a> pour les bons réflexes en boutique.</p>
+
+<h2>Une alarme adaptée au centre</h2>
+<p>Votre boutique a besoin de sa propre alarme, avec une alerte sur votre téléphone :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte de service et le rideau de la boutique.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la surface de vente et la réserve.</li>
+  <li><b>Une sirène intérieure</b> dont la puissance respecte le règlement du centre.</li>
+</ul>
+<p>La possibilité de vérifier sur vos caméras ce qui se passe, depuis votre téléphone, évite de déplacer inutilement la sécurité du centre pour une fausse alerte.</p>
+
+<h2>La fermeture du soir</h2>
+<p>Dans un centre, la fermeture se fait souvent au même moment pour toutes les boutiques, avec beaucoup de passage dans les allées. Faites la caisse hors de vue, vérifiez la porte de service et activez l'alarme avant de baisser le rideau. Voir notre article sur la <a href="/conseils/fermeture-du-soir">fermeture du soir</a>.</p>
+
+<h2>Le réseau de la boutique</h2>
+<p>Dans un centre, la connexion internet passe parfois par l'infrastructure du bâtiment. Vérifiez que votre caisse, votre terminal de paiement et vos caméras sont sur un réseau qui vous est propre et bien protégé. Voir notre article sur le <a href="/conseils/wifi-clients-separe">Wi-Fi client séparé</a>.</p>
+
+<h2>Informer les clients et les salariés</h2>
+<p>Un panneau à l'entrée de la boutique informe les clients qu'ils sont filmés, et vos salariés doivent être informés de la présence des caméras.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Protéger votre boutique</h2>
+<p>Nous préparons l'installation en tenant compte du règlement de votre centre, puis nous installons les caméras et l'alarme adaptées à votre boutique, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
