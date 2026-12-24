@@ -4223,4 +4223,70 @@ ARTICLES = [
 <h2>Protéger votre boutique</h2>
 <p>Nous préparons l'installation en tenant compte du règlement de votre centre, puis nous installons les caméras et l'alarme adaptées à votre boutique, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/alarme">notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="securite-opticien",
+        title="Magasin d'optique : protéger les montures en libre accès et les dossiers clients",
+        short="Opticien",
+        seo="Sécurité d'un magasin d'optique : caméras, alarme et données clients",
+        desc="Montures en présentoir, lunettes de soleil, salle d'examen, dossiers clients : comment sécuriser un magasin d'optique avec des caméras, une alarme et un réseau bien organisé.",
+        summary="Un opticien expose des centaines de montures que les clients doivent pouvoir essayer librement. Comment concilier libre accès, protection du stock et confidentialité des données.",
+        date="2026-12-24",
+        related=["vol-a-l-etalage", "proteger-vitrine-devanture"],
+        body="""
+<p>Un magasin d'optique a un défi particulier : il expose des centaines de montures et de lunettes de soleil, souvent de valeur, et les clients doivent pouvoir les prendre en main et les essayer. Dans le Sud, les lunettes de soleil sont en plus très demandées une grande partie de l'année. À cela s'ajoutent une salle d'examen, du matériel de mesure et des dossiers clients qui contiennent des informations de santé. La sécurité doit donc couvrir le stock, le matériel et les données.</p>
+
+<h2>Les points sensibles d'un magasin d'optique</h2>
+<ul>
+  <li><b>Les présentoirs en libre accès</b> : une monture se glisse facilement dans une poche ou un sac.</li>
+  <li><b>Les lunettes de soleil</b>, souvent placées près de l'entrée.</li>
+  <li><b>Le vol par diversion</b> : un client occupe le vendeur pendant qu'un autre se sert.</li>
+  <li><b>La salle d'examen et l'atelier</b> : matériel de mesure et de montage coûteux.</li>
+  <li><b>Les dossiers clients</b> : ordonnances, mesures, coordonnées.</li>
+  <li><b>La nuit</b> : intrusion par la vitrine ou la porte.</li>
+</ul>
+
+<h2>Organiser la surface de vente</h2>
+<ul>
+  <li><b>Les modèles les plus chers</b> dans une vitrine fermée ou sur des présentoirs à tige antivol.</li>
+  <li><b>Les lunettes de soleil</b> à portée de vue du comptoir plutôt que juste à côté de la porte.</li>
+  <li><b>Un nombre limité de montures</b> présentées en même temps à un client.</li>
+  <li><b>Des miroirs</b> qui servent aussi à garder une vue sur les rayons éloignés.</li>
+  <li><b>Un comptage rapide</b> des présentoirs en fin de journée, pour repérer un manque.</li>
+</ul>
+
+<h2>Où placer les caméras</h2>
+<ol>
+  <li><b>L'entrée</b> : une caméra qui cadre les visages au passage de la porte.</li>
+  <li><b>Les murs de présentoirs</b> : des vues qui couvrent les rayons, en particulier ceux qui ne sont pas visibles depuis le comptoir.</li>
+  <li><b>Le comptoir et la caisse</b>, en plongée, sans filmer le clavier du terminal de paiement.</li>
+  <li><b>L'atelier et la réserve</b>, où sont stockés les verres et les montures en commande.</li>
+</ol>
+<p><b>La salle d'examen ne doit pas être filmée</b> : c'est un espace où le client est examiné et où il parle de sa santé. Voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a> pour les bons réflexes en boutique.</p>
+
+<h2>Les dossiers clients : des données sensibles</h2>
+<p>Les ordonnances et les mesures visuelles sont des données de santé. Elles demandent une protection particulière :</p>
+<ul>
+  <li><b>Un compte par personne</b> sur le logiciel de gestion, avec un mot de passe solide.</li>
+  <li><b>Des postes verrouillés</b> dès qu'on s'en éloigne, et des écrans non visibles depuis la surface de vente.</li>
+  <li><b>Une sauvegarde régulière</b>, dont une copie hors du magasin. Voir notre article sur la <a href="/conseils/sauvegardes-3-2-1">règle de sauvegarde 3-2-1</a>.</li>
+  <li><b>Un réseau séparé</b> pour le Wi-Fi des clients, qui ne donne jamais accès aux postes de travail.</li>
+</ul>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Pour les règles sur les données de santé et la vidéosurveillance, consultez cnil.fr et service-public.fr.</p>
+
+<h2>La nuit : vitrine et alarme</h2>
+<p>Le soir, retirez les montures de valeur de la vitrine ou rangez-les dans un meuble fermé. Une alarme adaptée comprend :</p>
+<ul>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte, la réserve et l'accès arrière.</li>
+  <li><b>Des détecteurs de mouvement</b> dans la surface de vente et l'atelier.</li>
+  <li><b>Des détecteurs de bris de vitre</b> pour une grande vitrine.</li>
+  <li><b>Une sirène</b> et une <b>alerte sur votre téléphone</b>.</li>
+</ul>
+<p>Voir notre article sur la <a href="/conseils/proteger-vitrine-devanture">protection de la vitrine et de la devanture</a>.</p>
+
+<h2>Informer les clients et les salariés</h2>
+<p>Un panneau à l'entrée informe les clients que le magasin est filmé. Vos salariés doivent être informés de la présence des caméras, de leur but et des personnes qui peuvent consulter les images.</p>
+
+<h2>Sécuriser votre magasin d'optique</h2>
+<p>Nous étudions avec vous la surface de vente, l'atelier et la salle d'examen, puis nous installons les caméras, l'alarme et le réseau adaptés à votre magasin, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/informatique">notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
