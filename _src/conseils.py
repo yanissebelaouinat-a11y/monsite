@@ -4289,4 +4289,63 @@ ARTICLES = [
 <h2>Sécuriser votre magasin d'optique</h2>
 <p>Nous étudions avec vous la surface de vente, l'atelier et la salle d'examen, puis nous installons les caméras, l'alarme et le réseau adaptés à votre magasin, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a>, <a href="https://belaconnect.fr/informatique">notre offre réseau et informatique</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="commerce-avec-logement",
+        title="Vous habitez au-dessus de votre commerce : une alarme et des caméras qui s'adaptent",
+        short="Commerce et logement",
+        seo="Alarme et caméras quand on habite au-dessus de son commerce",
+        desc="Accès communs, alarme par zones, alertes la nuit, caméras du commerce et vie privée : comment sécuriser un commerce quand le logement est juste au-dessus ou à côté.",
+        summary="Habiter au-dessus de sa boutique rassure, mais pose des questions pratiques : comment armer l'alarme du commerce sans se bloquer chez soi, et où s'arrêtent les caméras.",
+        date="2026-12-25",
+        related=["alarme-commerce", "alarme-se-declenche-la-nuit"],
+        body="""
+<p>Beaucoup de commerçants vivent juste au-dessus ou à côté de leur boutique : boulangers, restaurateurs, épiciers, artisans. C'est pratique et rassurant, puisqu'on est sur place la nuit. Mais cela pose des questions concrètes : comment protéger le commerce sans déclencher l'alarme en rentrant chez soi, que faire en cas d'alerte la nuit, et comment séparer la surveillance du commerce de la vie de famille ?</p>
+
+<h2>Les particularités de cette situation</h2>
+<ul>
+  <li><b>Un accès commun</b> : il arrive que l'on passe par la boutique, l'arrière-boutique ou une cour pour rejoindre son logement.</li>
+  <li><b>Une présence la nuit</b> : vous êtes sur place, ce qui est un avantage, mais aussi une raison de ne pas vous mettre en danger.</li>
+  <li><b>Une frontière à tracer</b> entre ce qui relève du commerce et ce qui relève du domicile.</li>
+</ul>
+
+<h2>Une alarme découpée en zones</h2>
+<p>La solution la plus pratique est une alarme <b>découpée en zones</b>, que l'on active séparément :</p>
+<ul>
+  <li><b>La zone commerce</b> : boutique, réserve, laboratoire ou atelier, armée le soir à la fermeture.</li>
+  <li><b>La zone des accès communs</b> : un couloir ou une cour, armée seulement quand tout le monde est rentré, ou laissée désarmée.</li>
+  <li><b>La zone logement</b>, si vous souhaitez la protéger quand vous partez en congés.</li>
+</ul>
+<p>Le soir, vous armez la boutique et continuez à circuler librement chez vous. Quand vous partez plusieurs jours, vous armez tout. Voir notre article sur l'<a href="/conseils/alarme-commerce">alarme pour commerce</a>.</p>
+
+<h2>Bien placer les détecteurs</h2>
+<ol>
+  <li><b>Des détecteurs d'ouverture</b> sur la porte et le rideau de la boutique, la porte de service et la porte qui relie le commerce au logement.</li>
+  <li><b>Des détecteurs de mouvement</b> orientés vers l'intérieur de la boutique, et pas vers l'escalier qui monte chez vous.</li>
+  <li><b>Un clavier ou une commande</b> à la fois côté commerce et côté logement, pour armer et désarmer sans traverser une zone protégée.</li>
+</ol>
+
+<h2>Quand l'alarme se déclenche la nuit</h2>
+<p>Être sur place peut pousser à descendre voir immédiatement. C'est justement ce qu'il faut éviter. Les bons réflexes :</p>
+<ul>
+  <li><b>Regardez d'abord les caméras</b> depuis votre téléphone, sans quitter votre logement.</li>
+  <li><b>N'allez pas au contact</b> si vous voyez quelqu'un : appelez les secours.</li>
+  <li><b>Une sirène intérieure dans le commerce</b> fait généralement fuir les intrus rapidement.</li>
+  <li><b>Une porte solide et verrouillée</b> entre le commerce et le logement vous protège pendant ce temps.</li>
+</ul>
+<p>Voir notre article sur <a href="/conseils/alarme-se-declenche-la-nuit">que faire quand l'alarme se déclenche la nuit</a>.</p>
+
+<h2>Les caméras : le commerce, pas le domicile</h2>
+<p>Les caméras du commerce doivent couvrir la boutique, la réserve et les accès professionnels. Si un accès est partagé avec le logement, ou avec d'autres occupants de l'immeuble, la question est plus délicate : une caméra sur une cour ou un couloir commun demande en général l'accord des autres personnes concernées, voire de la copropriété.</p>
+<p>Gardez une séparation claire : les images du commerce sont consultées pour le commerce. Vos salariés doivent être informés de la présence des caméras, et les clients par un panneau à l'entrée.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Le réseau : un seul accès internet, deux usages</h2>
+<p>Souvent, une seule box sert au commerce et au logement. Dans ce cas, il est préférable de séparer les réseaux : la caisse, le terminal et les caméras d'un côté, les appareils de la famille de l'autre. Une tablette ou une console infectée à la maison ne doit pas pouvoir atteindre la caisse. Voir notre article sur la <a href="/conseils/securiser-box-internet">sécurisation de la box internet</a>.</p>
+
+<h2>Penser aux risques techniques</h2>
+<p>Vivre au-dessus d'un commerce, c'est aussi être directement concerné par un départ de feu ou un dégât des eaux en bas. Un détecteur de fumée dans la boutique, relié à une alerte qui sonne aussi dans le logement, est une précaution utile, en plus des obligations propres à votre activité.</p>
+
+<h2>Une installation pensée pour votre configuration</h2>
+<p>Nous étudions avec vous les accès entre le commerce et le logement, puis nous installons une alarme par zones et des caméras adaptées, faciles à utiliser au quotidien, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
+"""),
 ]
