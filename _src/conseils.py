@@ -4348,4 +4348,71 @@ ARTICLES = [
 <h2>Une installation pensée pour votre configuration</h2>
 <p>Nous étudions avec vous les accès entre le commerce et le logement, puis nous installons une alarme par zones et des caméras adaptées, faciles à utiliser au quotidien, partout dans le Sud. <a href="https://belaconnect.fr/alarme">Voir notre offre d'alarme</a> ou <a href="https://belaconnect.fr/contact?besoin=video-alarme">demander un devis gratuit</a>.</p>
 """),
+    dict(
+        slug="demarque-inconnue",
+        title="Démarque inconnue : comprendre d'où viennent les pertes de votre commerce",
+        short="Démarque inconnue",
+        seo="Démarque inconnue dans un commerce : causes et solutions",
+        desc="Vol client, erreurs de caisse, livraisons incomplètes, casse : comment repérer les causes de la démarque inconnue dans un commerce et la réduire avec des méthodes simples.",
+        summary="À l'inventaire, il manque de la marchandise et personne ne sait pourquoi. La démarque inconnue a plusieurs causes, pas seulement le vol. Comment la mesurer et la réduire.",
+        date="2026-12-26",
+        related=["vol-a-l-etalage", "proteger-la-caisse"],
+        body="""
+<p>À l'inventaire, le stock réel ne correspond pas au stock théorique : il manque des articles, et personne ne sait vraiment où ils sont passés. C'est ce qu'on appelle la <b>démarque inconnue</b>. On pense spontanément au vol à l'étalage, mais ce n'est qu'une des causes. Pour la réduire, il faut d'abord comprendre d'où elle vient.</p>
+
+<h2>Les principales causes</h2>
+<ul>
+  <li><b>Le vol par les clients</b> : à l'étalage, par diversion, ou en échangeant des étiquettes.</li>
+  <li><b>Les erreurs de caisse</b> : un article oublié, scanné deux fois, une mauvaise quantité, un rendu de monnaie erroné.</li>
+  <li><b>Les erreurs de réception</b> : une livraison incomplète signée sans vérification, une erreur de quantité du fournisseur.</li>
+  <li><b>La casse et les produits abîmés</b> jetés sans être enregistrés.</li>
+  <li><b>Les erreurs administratives</b> : retours, échanges ou dons non saisis, stock mal mis à jour.</li>
+  <li><b>Les détournements internes</b> : plus rares, mais à ne pas exclure.</li>
+</ul>
+<p>Dans beaucoup de commerces, les erreurs administratives et de réception pèsent autant que le vol.</p>
+
+<h2>Mesurer avant d'agir</h2>
+<ol>
+  <li><b>Faites des inventaires réguliers</b>, au moins partiels, sur les produits les plus chers ou les plus volés.</li>
+  <li><b>Notez les écarts par famille de produits</b> : une perte concentrée sur un rayon donne une piste.</li>
+  <li><b>Enregistrez la casse</b> et les produits retirés de la vente.</li>
+  <li><b>Comparez les écarts de caisse</b> jour par jour.</li>
+</ol>
+<p>Une perte qui touche surtout les petits articles près de l'entrée fait penser au vol client. Une perte sur toute une livraison fait penser à la réception. Une perte régulière sur la caisse fait penser à des erreurs ou à un problème de procédure.</p>
+
+<h2>Réduire le vol client</h2>
+<ul>
+  <li><b>Une caméra à l'entrée</b> qui cadre les visages, et des caméras sur les rayons non visibles depuis la caisse.</li>
+  <li><b>Les produits de valeur</b> près du comptoir ou en vitrine fermée.</li>
+  <li><b>Un accueil systématique</b> des clients qui entrent.</li>
+  <li><b>Un écran visible</b> qui montre que le magasin est filmé.</li>
+</ul>
+<p>Voir notre article sur le <a href="/conseils/vol-a-l-etalage">vol à l'étalage</a>.</p>
+
+<h2>Fiabiliser la caisse</h2>
+<p>Une caméra en plongée sur le comptoir, sans filmer le clavier du terminal de paiement, permet de vérifier après coup une erreur de rendu ou un litige avec un client. Un fond de caisse compté à l'ouverture et à la fermeture, et des écarts notés chaque jour, permettent de repérer rapidement un problème. Voir notre article sur la <a href="/conseils/proteger-la-caisse">protection de la caisse</a>.</p>
+
+<h2>Fiabiliser la réception</h2>
+<ul>
+  <li><b>Vérifiez chaque livraison</b> avant de signer : nombre de colis, puis contenu dès que possible.</li>
+  <li><b>Notez les réserves</b> sur le bon de livraison en cas d'écart.</li>
+  <li><b>Ne laissez pas une livraison sans surveillance</b> près d'une porte ouverte.</li>
+  <li><b>Une caméra sur la zone de réception</b> permet de vérifier ce qui a été livré en cas de litige avec un fournisseur.</li>
+</ul>
+
+<h2>La question délicate des pertes internes</h2>
+<p>Si les écarts laissent penser à un problème interne, la prudence s'impose. Des caméras peuvent filmer la caisse ou la réserve pour protéger les biens, mais elles ne doivent pas servir à surveiller en permanence un salarié à son poste. Les salariés doivent être informés de la présence des caméras, et toute démarche disciplinaire suit des règles précises. Voir notre article sur ce qu'il est possible de <a href="/conseils/filmer-ses-salaries">filmer ou non au travail</a>.</p>
+<p class="small-note">Ces informations sont données à titre indicatif et ne remplacent pas un conseil juridique. Les règles dépendent de votre situation : consultez cnil.fr et service-public.fr.</p>
+
+<h2>Les bonnes habitudes</h2>
+<ul>
+  <li>Un inventaire tournant sur les produits sensibles.</li>
+  <li>Une procédure claire pour la casse, les retours et les échanges.</li>
+  <li>Des accès limités à la réserve.</li>
+  <li>Des caméras bien placées, dont vous savez retrouver rapidement une séquence.</li>
+</ul>
+
+<h2>Des outils pour réduire vos pertes</h2>
+<p>Nous vous aidons à placer les caméras là où elles sont vraiment utiles, à l'entrée, en caisse, en réserve et en réception, et à retrouver rapidement les images quand vous en avez besoin, partout dans le Sud. <a href="https://belaconnect.fr/videosurveillance">Voir notre offre de vidéosurveillance</a> ou <a href="https://belaconnect.fr/contact?besoin=video">demander un devis gratuit</a>.</p>
+"""),
 ]
